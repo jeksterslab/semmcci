@@ -1,7 +1,7 @@
 ---
 title: "Benchmark: Comparing the Monte Carlo Method with Nonparametric Bootstrapping (MI)"
 author: "Ivan Jacob Agaloos Pesigan"
-date: "2026-11-28"
+date: "2026-11-29"
 bibliography: "vignettes.bib"
 csl: https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl
 nocite: |
@@ -238,9 +238,9 @@ benchmark_mi_01 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_mi_01, unit = "ms")
-#>   expr       min        lq       mean    median         uq        max neval
-#> 1   MC   137.652   138.478   146.8779   149.092   151.8456   162.0796    10
-#> 2   NB 14298.137 14534.178 14597.0408 14635.770 14661.5748 14719.8960    10
+#>   expr        min        lq      mean     median         uq        max neval
+#> 1   MC   136.5133   138.794   145.625   144.2578   152.1651   155.2858    10
+#> 2   NB 14579.7975 14661.052 14764.346 14811.9037 14828.2780 14953.1582    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -248,9 +248,9 @@ summary(object = benchmark_mi_01, unit = "ms")
 
 ``` r
 summary(object = benchmark_mi_01, unit = "relative")
-#>   expr      min       lq     mean   median       uq      max neval
-#> 1   MC   1.0000   1.0000  1.00000  1.00000  1.00000  1.00000    10
-#> 2   NB 103.8716 104.9566 99.38214 98.16601 96.55579 90.81891    10
+#>   expr      min       lq    mean   median       uq      max neval
+#> 1   MC   1.0000   1.0000   1.000   1.0000  1.00000  1.00000    10
+#> 2   NB 106.8013 105.6318 101.386 102.6766 97.44859 96.29442    10
 ```
 
 ## Plot
@@ -296,9 +296,9 @@ benchmark_mi_02 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_mi_02, unit = "ms")
-#>   expr        min         lq       mean     median         uq        max neval
-#> 1   MC   101.6326   102.9089   108.9646   108.8429   112.6656   120.2794    10
-#> 2   NB 14262.5144 14616.6166 14615.1787 14637.4255 14654.7847 14772.0963    10
+#>   expr        min         lq       mean    median         uq        max neval
+#> 1   MC   102.5277   106.0094   109.3129   108.231   113.8369   118.3816    10
+#> 2   NB 14328.3697 14722.7100 14805.8565 14840.568 14956.0464 15115.4943    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -306,9 +306,9 @@ summary(object = benchmark_mi_02, unit = "ms")
 
 ``` r
 summary(object = benchmark_mi_02, unit = "relative")
-#>   expr     min       lq     mean   median       uq      max neval
-#> 1   MC   1.000   1.0000   1.0000   1.0000   1.0000   1.0000    10
-#> 2   NB 140.334 142.0345 134.1277 134.4821 130.0733 122.8148    10
+#>   expr      min       lq     mean   median       uq      max neval
+#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10
+#> 2   NB 139.7512 138.8812 135.4448 137.1194 131.3813 127.6845    10
 ```
 
 ## Plot
