@@ -1,8 +1,8 @@
 # Written by rProject::Lock() at make auto. Do not edit.
 # make project restores it (locally and in GitHub Actions);
 # make upgrade moves it forward at the next make auto.
-rproject_sha <- "9d75ebf4ea267e4392a6fb527f576c77ff24c7d6"
-rproject_version <- "0.0.82"
+rproject_sha <- "8046828081e3d9862108b564bd698fe19e28e4a5"
+rproject_version <- "0.0.83"
 # the image: CI runs `image` (a digest), or `image_name`:latest
 # when it has no digest; packages the image lacks come from the
 # Posit Package Manager snapshot of `snapshot`
