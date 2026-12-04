@@ -134,17 +134,17 @@ Nonparametric bootstrap confidence intervals can be generated in
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_complete_01``, unit ``=`` ``"ms"``)`\
-`#>   expr       min        lq       mean     median         uq        max neval`\
-`#> 1   MC   22.9605   23.1456   24.86747   23.82272   25.81234   31.74398    10`\
-`#> 2   NB 5394.3293 5454.3311 5505.65403 5500.09627 5565.71015 5613.47240    10`
+`#>   expr        min         lq       mean     median         uq        max neval`\
+`#> 1   MC   22.66985   23.14481   24.93042   23.88578   25.60275   31.28147    10`\
+`#> 2   NB 5458.31606 5466.13102 5537.54010 5523.39944 5549.49007 5780.56961    10`
 
 ### Summary of Benchmark Results Relative to the Faster Method
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_complete_01``, unit ``=`` ``"relative"``)`\
-`#>   expr      min      lq     mean   median       uq      max neval`\
-`#> 1   MC   1.0000   1.000   1.0000   1.0000   1.0000   1.0000    10`\
-`#> 2   NB 234.9396 235.653 221.3999 230.8761 215.6221 176.8358    10`
+`#>   expr      min       lq     mean   median       uq      max neval`\
+`#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10`\
+`#> 2   NB 240.7742 236.1709 222.1198 231.2422 216.7536 184.7922    10`
 
 ## Plot
 
@@ -177,9 +177,9 @@ Nonparametric bootstrap confidence intervals can be generated in
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_complete_02``, unit ``=`` ``"ms"``)`\
-`#>   expr         min          lq        mean      median          uq         max`\
-`#> 1   MC    3.416126    3.554405    3.807425    3.569353    3.666625    5.469466`\
-`#> 2   NB 5441.923245 5463.808122 5492.074518 5489.535320 5508.875170 5553.334549`\
+`#>   expr         min         lq        mean      median          uq         max`\
+`#> 1   MC    3.517332    3.54845    3.710105    3.578066    3.754577    4.191498`\
+`#> 2   NB 5374.180611 5452.85428 5479.582773 5485.741066 5513.099434 5579.177816`\
 `#>   neval`\
 `#> 1    10`\
 `#> 2    10`
@@ -188,9 +188,9 @@ Nonparametric bootstrap confidence intervals can be generated in
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_complete_02``, unit ``=`` ``"relative"``)`\
-`#>   expr     min       lq     mean   median       uq      max neval`\
-`#> 1   MC    1.00    1.000    1.000    1.000    1.000    1.000    10`\
-`#> 2   NB 1593.01 1537.193 1442.464 1537.964 1502.438 1015.334    10`
+`#>   expr      min       lq     mean   median       uq     max neval`\
+`#> 1   MC    1.000    1.000    1.000    1.000    1.000    1.00    10`\
+`#> 2   NB 1527.914 1536.686 1476.935 1533.158 1468.368 1331.07    10`
 
 ## Plot
 
