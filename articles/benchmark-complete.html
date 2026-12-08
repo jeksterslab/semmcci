@@ -219,21 +219,18 @@ Monte Carlo confidence intervals.</p>
 </h3>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_complete_01</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr         min          lq       mean      median          uq      max</span></span>
-<span><span class="co">#&gt; 1   MC    54.30995    55.58488    66.3277    58.34582    71.68582   112.96</span></span>
-<span><span class="co">#&gt; 2   NB 15631.92177 17261.27557 17551.5543 17586.01869 18155.27062 19267.82</span></span>
-<span><span class="co">#&gt;   neval</span></span>
-<span><span class="co">#&gt; 1    10</span></span>
-<span><span class="co">#&gt; 2    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr        min         lq       mean    median         uq        max neval</span></span>
+<span><span class="co">#&gt; 1   MC   32.11376   33.74426   42.08631   39.2341   49.18015   63.56042    10</span></span>
+<span><span class="co">#&gt; 2   NB 8088.00598 8935.47596 9034.20350 9113.7636 9345.71802 9520.64700    10</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="summary-of-benchmark-results-relative-to-the-faster-method">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method"></a>
 </h3>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_complete_01</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min       lq     mean   median       uq      max neval</span></span>
-<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10</span></span>
-<span><span class="co">#&gt; 2   NB 287.8279 310.5391 264.6188 301.4101 253.2617 170.5722    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr      min       lq    mean   median       uq      max neval</span></span>
+<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.000   1.0000   1.0000   1.0000    10</span></span>
+<span><span class="co">#&gt; 2   NB 251.8548 264.7999 214.659 232.2919 190.0303 149.7889    10</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
@@ -269,21 +266,21 @@ Monte Carlo confidence intervals.</p>
 </h3>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_complete_02</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr          min           lq        mean       median          uq</span></span>
-<span><span class="co">#&gt; 1   MC     8.260847     8.530324    11.52689     8.896196    14.73582</span></span>
-<span><span class="co">#&gt; 2   NB 14434.879097 15405.414064 16055.71011 15915.483244 17061.67413</span></span>
-<span><span class="co">#&gt;           max neval</span></span>
-<span><span class="co">#&gt; 1    21.75721    10</span></span>
-<span><span class="co">#&gt; 2 17959.62243    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr         min          lq       mean      median          uq         max</span></span>
+<span><span class="co">#&gt; 1   MC    4.047288    4.472627    5.19042    4.942666    5.578525    6.848763</span></span>
+<span><span class="co">#&gt; 2   NB 7278.843774 7372.495012 7683.77210 7484.768082 7775.847858 8628.194086</span></span>
+<span><span class="co">#&gt;   neval</span></span>
+<span><span class="co">#&gt; 1    10</span></span>
+<span><span class="co">#&gt; 2    10</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="summary-of-benchmark-results-relative-to-the-faster-method-1">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method-1"></a>
 </h3>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_complete_02</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min       lq     mean   median       uq      max neval</span></span>
-<span><span class="co">#&gt; 1   MC    1.000    1.000    1.000    1.000    1.000   1.0000    10</span></span>
-<span><span class="co">#&gt; 2   NB 1747.385 1805.959 1392.891 1789.021 1157.837 825.4559    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr     min       lq     mean   median      uq      max neval</span></span>
+<span><span class="co">#&gt; 1   MC    1.00    1.000    1.000    1.000    1.00    1.000    10</span></span>
+<span><span class="co">#&gt; 2   NB 1798.45 1648.359 1480.376 1514.318 1393.89 1259.818    10</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
