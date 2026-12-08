@@ -1,7 +1,7 @@
 # Written by rProject::Lock() at make auto. Do not edit.
 # make project restores it (locally and in GitHub Actions);
 # make upgrade moves it forward at the next make auto.
-rproject_sha <- "c99877bd89dcca2ff89a36aba1e022c830e4c7ec"
+rproject_sha <- "ecdf4950fc29146253d798483f582a091fad151e"
 rproject_version <- "0.0.95"
 # the image: CI runs `image` (a digest), or `image_name`:latest
 # when it has no digest; packages the image lacks come from the

@@ -238,9 +238,9 @@ benchmark_mi_01 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_mi_01, unit = "ms")
-#>   expr        min         lq       mean     median         uq        max neval
-#> 1   MC   308.8935   311.4217   375.6979   327.5805   449.3799   558.0632    10
-#> 2   NB 33750.3745 34687.3551 35917.1856 35542.8082 36960.6010 39334.7048    10
+#>   expr        min        lq       mean     median         uq        max neval
+#> 1   MC   137.9635   146.528   151.3521   149.9131   155.8473   166.6599    10
+#> 2   NB 14719.8872 15822.076 15795.0139 15922.2963 16029.1578 16119.0688    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -248,9 +248,9 @@ summary(object = benchmark_mi_01, unit = "ms")
 
 ``` r
 summary(object = benchmark_mi_01, unit = "relative")
-#>   expr      min       lq     mean  median       uq      max neval
-#> 1   MC   1.0000   1.0000  1.00000   1.000  1.00000  1.00000    10
-#> 2   NB 109.2622 111.3839 95.60125 108.501 82.24801 70.48432    10
+#>   expr     min       lq     mean   median       uq      max neval
+#> 1   MC   1.000   1.0000   1.0000   1.0000   1.0000  1.00000    10
+#> 2   NB 106.694 107.9799 104.3594 106.2102 102.8517 96.71834    10
 ```
 
 ## Plot
@@ -296,9 +296,9 @@ benchmark_mi_02 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_mi_02, unit = "ms")
-#>   expr        min         lq       mean     median         uq        max neval
-#> 1   MC   109.0842   150.6519   198.2374   215.6139   230.5948   247.8266    10
-#> 2   NB 15016.0844 17011.7649 24066.7585 23445.4994 32106.2101 32311.3095    10
+#>   expr        min         lq       mean    median         uq        max neval
+#> 1   MC   105.9349   114.8111   117.3419   117.407   122.8424   127.6432    10
+#> 2   NB 14443.9409 14869.8030 15539.7897 15677.283 16045.5622 16855.9007    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -306,9 +306,9 @@ summary(object = benchmark_mi_02, unit = "ms")
 
 ``` r
 summary(object = benchmark_mi_02, unit = "relative")
-#>   expr      min      lq     mean   median       uq      max neval
-#> 1   MC   1.0000   1.000   1.0000   1.0000   1.0000   1.0000    10
-#> 2   NB 137.6559 112.921 121.4037 108.7384 139.2322 130.3787    10
+#>   expr      min       lq     mean   median      uq      max neval
+#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.000   1.0000    10
+#> 2   NB 136.3473 129.5154 132.4317 133.5293 130.619 132.0548    10
 ```
 
 ## Plot
