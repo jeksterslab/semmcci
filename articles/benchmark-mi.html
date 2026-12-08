@@ -288,17 +288,17 @@ Imputation)<a class="anchor" aria-label="anchor" href="#nonparametric-bootstrap-
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_01</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
 <span><span class="co">#&gt;   expr        min         lq       mean     median         uq        max neval</span></span>
-<span><span class="co">#&gt; 1   MC   137.1747   138.4433   144.5363   144.0946   149.1522   152.8315    10</span></span>
-<span><span class="co">#&gt; 2   NB 14347.4181 14497.3090 14606.3469 14642.7338 14733.9877 14751.9998    10</span></span></code></pre></div>
+<span><span class="co">#&gt; 1   MC   308.8935   311.4217   375.6979   327.5805   449.3799   558.0632    10</span></span>
+<span><span class="co">#&gt; 2   NB 33750.3745 34687.3551 35917.1856 35542.8082 36960.6010 39334.7048    10</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="summary-of-benchmark-results-relative-to-the-faster-method">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method"></a>
 </h3>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_01</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min       lq     mean   median       uq      max neval</span></span>
-<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.0000   1.0000  1.00000  1.00000    10</span></span>
-<span><span class="co">#&gt; 2   NB 104.5923 104.7166 101.0566 101.6189 98.78494 96.52459    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr      min       lq     mean  median       uq      max neval</span></span>
+<span><span class="co">#&gt; 1   MC   1.0000   1.0000  1.00000   1.000  1.00000  1.00000    10</span></span>
+<span><span class="co">#&gt; 2   NB 109.2622 111.3839 95.60125 108.501 82.24801 70.48432    10</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
@@ -343,17 +343,17 @@ Multiple Imputation<a class="anchor" aria-label="anchor" href="#benchmark---mont
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_02</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
 <span><span class="co">#&gt;   expr        min         lq       mean     median         uq        max neval</span></span>
-<span><span class="co">#&gt; 1   MC   100.7467   102.0983   106.3715   105.8264   109.4903   112.0651    10</span></span>
-<span><span class="co">#&gt; 2   NB 14242.9907 14489.8790 14613.9733 14642.6666 14756.4080 14796.4993    10</span></span></code></pre></div>
+<span><span class="co">#&gt; 1   MC   109.0842   150.6519   198.2374   215.6139   230.5948   247.8266    10</span></span>
+<span><span class="co">#&gt; 2   NB 15016.0844 17011.7649 24066.7585 23445.4994 32106.2101 32311.3095    10</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="summary-of-benchmark-results-relative-to-the-faster-method-1">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method-1"></a>
 </h3>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_02</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min       lq     mean   median       uq      max neval</span></span>
-<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10</span></span>
-<span><span class="co">#&gt; 2   NB 141.3742 141.9209 137.3861 138.3649 134.7737 132.0349    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr      min      lq     mean   median       uq      max neval</span></span>
+<span><span class="co">#&gt; 1   MC   1.0000   1.000   1.0000   1.0000   1.0000   1.0000    10</span></span>
+<span><span class="co">#&gt; 2   NB 137.6559 112.921 121.4037 108.7384 139.2322 130.3787    10</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
