@@ -26,6 +26,7 @@ number of Monte Carlo replications, and confidence intervals.
 Summary Method for an Object of Class \code{semmcci}
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -79,7 +80,7 @@ unstd <- MCMI(
 std <- MCStd(unstd)
 summary(unstd)
 summary(std)
-
+\dontshow{\}) # examplesIf}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

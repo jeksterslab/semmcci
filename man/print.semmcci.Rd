@@ -26,6 +26,7 @@ number of Monte Carlo replications, and confidence intervals.
 Print Method for Object of Class \code{semmcci}
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -79,7 +80,7 @@ unstd <- MCMI(
 std <- MCStd(unstd)
 print(unstd)
 print(std)
-
+\dontshow{\}) # examplesIf}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

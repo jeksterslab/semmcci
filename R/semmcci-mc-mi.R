@@ -59,7 +59,7 @@
 #'     \item{fun}{Function used ("MCMI").}
 #'   }
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'

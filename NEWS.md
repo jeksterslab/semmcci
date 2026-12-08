@@ -13,7 +13,11 @@
 - Internal helper copies refreshed from lavHelper 0.0.2, nBootstrap 0.1.0, and miHelper 0.1.0.
 - Internal `.ThetaHatStarScreen()` (used by betaMC through processLM) returns the counts of the screened draws as the
   attribute `"screen"`: requested, retained, rejected, redraws, and exhausted (dropped after `iter` failed redraws).
-  The redraws use the same `pd` and `tol` as the first pass. The draws are unchanged.
+  The redraws use the same `pd` and `tol` as the first pass.
+- `decomposition = "eigen"` (the default) uses the symmetric square root of the sampling variance-covariance matrix
+  (randomGaussian 0.9.5). The draws no longer depend on the signs of the eigenvectors, which are arbitrary and can change
+  with the number of BLAS threads. Results for a fixed seed differ from 1.1.6 within Monte Carlo error.
+- The examples that use data from `psych` run only when it is installed. `bmemLavaan` is no longer in `Suggests`.
 
 # semmcci 1.1.6
 

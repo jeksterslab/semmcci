@@ -19,6 +19,7 @@ of parameter estimates.
 Sampling Covariance Matrix of the Parameter Estimates
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -72,7 +73,7 @@ unstd <- MCMI(
 std <- MCStd(unstd)
 vcov(unstd)
 vcov(std)
-
+\dontshow{\}) # examplesIf}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

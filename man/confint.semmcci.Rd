@@ -25,6 +25,7 @@ Returns a matrix of confidence intervals.
 Monte Carlo Confidence Intervals for the Parameter Estimates
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -78,7 +79,7 @@ unstd <- MCMI(
 std <- MCStd(unstd)
 confint(unstd)
 confint(std)
-
+\dontshow{\}) # examplesIf}
 }
 \author{
 Ivan Jacob Agaloos Pesigan

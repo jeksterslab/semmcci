@@ -11,7 +11,7 @@
 #' @return Prints a matrix of estimates, standard errors,
 #'   number of Monte Carlo replications, and confidence intervals.
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'
@@ -95,7 +95,7 @@ print.semmcci <- function(x,
 #' @return Returns a matrix of estimates, standard errors,
 #'   number of Monte Carlo replications, and confidence intervals.
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'
@@ -218,7 +218,7 @@ print.summary.semmcci <- function(x,
 #' @param ... additional arguments.
 #' @return Returns a vector of parameter estimates.
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'
@@ -289,7 +289,7 @@ coef.semmcci <- function(object,
 #' @return Returns a matrix of the variance-covariance matrix
 #'   of parameter estimates.
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'
@@ -366,7 +366,7 @@ vcov.semmcci <- function(object,
 #' @param level the confidence level required.
 #' @return Returns a matrix of confidence intervals.
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'

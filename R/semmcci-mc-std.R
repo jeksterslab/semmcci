@@ -49,7 +49,7 @@
 #'     \item{fun}{Function used ("MCStd").}
 #'   }
 #'
-#' @examples
+#' @examplesIf requireNamespace("psych", quietly = TRUE)
 #' library(semmcci)
 #' library(lavaan)
 #'

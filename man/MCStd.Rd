@@ -59,6 +59,7 @@ where \eqn{\hat{G}} is the empirical distribution function of the draws
 (Preacher & Selig, 2012).
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -110,7 +111,7 @@ unstd <- MCMI(
 
 ## Standardized Monte Carlo ------------------------------------------------
 MCStd(unstd, alpha = 0.05)
-
+\dontshow{\}) # examplesIf}
 }
 \references{
 Pesigan, I. J. A., & Cheung, S. F. (2024).

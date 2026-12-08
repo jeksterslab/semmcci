@@ -82,9 +82,10 @@ where \eqn{\boldsymbol{A}^{\prime} \boldsymbol{A} = \hat{\boldsymbol{V}}}.
 With \code{decomposition = "eigen"},
 \eqn{\hat{\boldsymbol{V}} = \boldsymbol{Q} \boldsymbol{\Lambda}
 \boldsymbol{Q}^{\prime}} and
-\eqn{\boldsymbol{A} = \boldsymbol{\Lambda}_{+}^{1 / 2}
+\eqn{\boldsymbol{A} = \boldsymbol{Q} \boldsymbol{\Lambda}_{+}^{1 / 2}
 \boldsymbol{Q}^{\prime}},
-with negative eigenvalues set to zero;
+with negative eigenvalues set to zero
+(the draws do not depend on the signs of the eigenvectors);
 with \code{decomposition = "chol"}, \eqn{\boldsymbol{A}} is the upper Cholesky
 factor (the eigenvalue decomposition is used if it fails);
 \code{decomposition = "svd"} uses the singular value decomposition.
@@ -102,6 +103,7 @@ where \eqn{\hat{G}} is the empirical distribution function of the draws
 (Preacher & Selig, 2012).
 }
 \examples{
+\dontshow{if (requireNamespace("psych", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 library(semmcci)
 library(lavaan)
 
@@ -127,7 +129,7 @@ MC(
   R = 5L, # use a large value e.g., 20000L for actual research
   alpha = 0.05
 )
-
+\dontshow{\}) # examplesIf}
 }
 \references{
 MacKinnon, D. P., Lockwood, C. M., & Williams, J. (2004).
