@@ -6,6 +6,10 @@ This is a patch update (1.1.6 -> 1.1.7).
 - New internal `.MCApply()` makes `MC()` with defined parameters about 2.4 times faster; results are unchanged.
 - Documentation and code style updates (named arguments, `pkg::fn()` calls, linked DOI in the README and vignette).
 - The percentile confidence intervals use compiled quantiles (C++, `Rcpp` and `RcppArmadillo`), identical to `stats::quantile()`.
+- `decomposition = "eigen"` (the default) uses the symmetric square root of the sampling variance-covariance matrix, so the draws
+  no longer depend on the signs of the eigenvectors (they could change with the number of BLAS threads).
+  Results for a fixed seed differ from 1.1.6 within Monte Carlo error.
+- Examples that use data from psych run only when it is installed; bmemLavaan is removed from `Suggests`.
 
 ## Test environments
 
@@ -19,5 +23,4 @@ This is a patch update (1.1.6 -> 1.1.7).
 
 ## Reverse dependencies
 
-- wsMed 1.2.2 (the only reverse dependency on CRAN): `R CMD check` with semmcci 1.1.7, Status: OK
-  (2026-11-19; to be repeated with the final 1.1.7 before submission).
+- wsMed 1.2.2 (the only reverse dependency on CRAN): `R CMD check` with semmcci 1.1.7, Status: OK (2026-12-06).

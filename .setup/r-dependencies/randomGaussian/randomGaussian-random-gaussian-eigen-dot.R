@@ -1,6 +1,13 @@
 #' Generate Random Variates from the Gaussian Distribution
 #' (Eigen Decomposition)
 #'
+#' The draws are \eqn{\boldsymbol{Z} \boldsymbol{V}
+#' \boldsymbol{D}^{1 / 2} \boldsymbol{V}^{\prime}},
+#' with the eigenvectors \eqn{\boldsymbol{V}}
+#' and the eigenvalues \eqn{\boldsymbol{D}}
+#' (negative eigenvalues are set to zero).
+#' They do not depend on the signs of the eigenvectors.
+#'
 #' @author Ivan Jacob Agaloos Pesigan
 #'
 #' @param Z Numeric matrix.
@@ -17,11 +24,15 @@
 #' @noRd
 .RandomGaussianEigen <- function(Z,
                                  eigen) {
+  # symmetric square root: the signs of the eigenvectors are arbitrary
+  # (they can change with the number of BLAS threads) and cancel here
   Z %*% (
-    t(x = eigen$vectors) * sqrt(
-      x = pmax(
-        eigen$values,
-        0
+    eigen$vectors %*% (
+      t(x = eigen$vectors) * sqrt(
+        x = pmax(
+          eigen$values,
+          0
+        )
       )
     )
   )

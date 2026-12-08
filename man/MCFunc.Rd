@@ -105,9 +105,10 @@ where \eqn{\boldsymbol{A}^{\prime} \boldsymbol{A} = \hat{\boldsymbol{V}}}.
 With \code{decomposition = "eigen"},
 \eqn{\hat{\boldsymbol{V}} = \boldsymbol{Q} \boldsymbol{\Lambda}
 \boldsymbol{Q}^{\prime}} and
-\eqn{\boldsymbol{A} = \boldsymbol{\Lambda}_{+}^{1 / 2}
+\eqn{\boldsymbol{A} = \boldsymbol{Q} \boldsymbol{\Lambda}_{+}^{1 / 2}
 \boldsymbol{Q}^{\prime}},
-with negative eigenvalues set to zero;
+with negative eigenvalues set to zero
+(the draws do not depend on the signs of the eigenvectors);
 with \code{decomposition = "chol"}, \eqn{\boldsymbol{A}} is the upper Cholesky
 factor (the eigenvalue decomposition is used if it fails);
 \code{decomposition = "svd"} uses the singular value decomposition.

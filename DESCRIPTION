@@ -48,6 +48,5 @@ Suggests:
     testthat,
     MASS,
     psych,
-    Amelia,
-    bmemLavaan
+    Amelia
 Config/roxygen2/version: 8.1.2.9000

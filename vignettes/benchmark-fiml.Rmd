@@ -1,7 +1,7 @@
 ---
 title: "Benchmark: Comparing the Monte Carlo Method with Nonparametric Bootstrapping (FIML)"
 author: "Ivan Jacob Agaloos Pesigan"
-date: "2026-12-06"
+date: "2026-12-08"
 bibliography: "vignettes.bib"
 csl: https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl
 nocite: |
@@ -101,15 +101,15 @@ to generate Monte Carlo confidence intervals.
 MC(lav = fit, R = 100L, alpha = 0.05)
 #> Monte Carlo Confidence Intervals
 #>             est     se   R   2.5%  97.5%
-#> cp       0.2419 0.0305 100 0.1806 0.3004
-#> b        0.5166 0.0335 100 0.4513 0.5798
-#> a        0.4989 0.0319 100 0.4448 0.5615
-#> X~~X     1.0951 0.0621 100 0.9856 1.2026
-#> Y~~Y     0.5796 0.0307 100 0.5257 0.6413
-#> M~~M     0.8045 0.0464 100 0.6983 0.8764
-#> indirect 0.2577 0.0236 100 0.2180 0.3059
-#> direct   0.2419 0.0305 100 0.1806 0.3004
-#> total    0.4996 0.0333 100 0.4353 0.5569
+#> cp       0.2419 0.0346 100 0.1772 0.3068
+#> b        0.5166 0.0353 100 0.4576 0.5875
+#> a        0.4989 0.0324 100 0.4219 0.5548
+#> X~~X     1.0951 0.0577 100 0.9820 1.1928
+#> Y~~Y     0.5796 0.0307 100 0.5179 0.6336
+#> M~~M     0.8045 0.0432 100 0.7197 0.8887
+#> indirect 0.2577 0.0228 100 0.2206 0.3051
+#> direct   0.2419 0.0346 100 0.1772 0.3068
+#> total    0.4996 0.0309 100 0.4385 0.5461
 ```
 
 ## Nonparametric Bootstrap Confidence Intervals
@@ -191,9 +191,9 @@ benchmark_fiml_01 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_fiml_01, unit = "ms")
-#>   expr         min          lq        mean      median          uq         max
-#> 1   MC    37.28076    37.60106    39.26687    38.46045    39.97758    45.22064
-#> 2   NB 11533.28656 11586.35682 11606.29086 11599.94368 11650.50308 11683.09956
+#>   expr         min          lq        mean     median          uq         max
+#> 1   MC    36.80731    38.28068    39.40183    39.1969    40.17203    45.14204
+#> 2   NB 11278.29636 11373.75473 11397.90218 11403.8392 11439.91465 11467.73639
 #>   neval
 #> 1    10
 #> 2    10
@@ -206,7 +206,7 @@ summary(object = benchmark_fiml_01, unit = "ms")
 summary(object = benchmark_fiml_01, unit = "relative")
 #>   expr      min       lq     mean   median       uq      max neval
 #> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10
-#> 2   NB 309.3629 308.1391 295.5746 301.6071 291.4259 258.3577    10
+#> 2   NB 306.4145 297.1147 289.2734 290.9373 284.7731 254.0367    10
 ```
 
 ## Plot
@@ -247,12 +247,12 @@ benchmark_fiml_02 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_fiml_02, unit = "ms")
-#>   expr         min           lq         mean      median           uq
-#> 1   MC     3.54322     3.656973     4.080337     3.68954     4.186419
-#> 2   NB 11535.85826 11584.223838 11606.763240 11599.22654 11636.887294
-#>            max neval
-#> 1     6.604454    10
-#> 2 11680.846531    10
+#>   expr          min           lq         mean       median           uq
+#> 1   MC     3.451508     3.488306     3.872184     3.661662     3.918966
+#> 2   NB 11274.073146 11294.237898 11350.913863 11346.848921 11380.660358
+#>           max neval
+#> 1     5.54912    10
+#> 2 11487.85988    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -260,9 +260,9 @@ summary(object = benchmark_fiml_02, unit = "ms")
 
 ``` r
 summary(object = benchmark_fiml_02, unit = "relative")
-#>   expr      min       lq    mean   median       uq      max neval
-#> 1   MC    1.000    1.000    1.00    1.000    1.000    1.000    10
-#> 2   NB 3255.756 3167.708 2844.56 3143.814 2779.676 1768.632    10
+#>   expr     min       lq     mean   median       uq      max neval
+#> 1   MC    1.00    1.000    1.000    1.000    1.000    1.000    10
+#> 2   NB 3266.42 3237.743 2931.398 3098.825 2903.996 2070.213    10
 ```
 
 ## Plot
