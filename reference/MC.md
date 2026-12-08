@@ -98,9 +98,10 @@ and \\(\hat{\boldsymbol{V}}\\) its sampling covariance matrix,
 = 1, \dots, R,\$\$ where \\(\boldsymbol{A}^{\prime} \boldsymbol{A} =
 \hat{\boldsymbol{V}}\\). With `decomposition = "eigen"`,
 \\(\hat{\boldsymbol{V}} = \boldsymbol{Q} \boldsymbol{\Lambda}
-\boldsymbol{Q}^{\prime}\\) and \\(\boldsymbol{A} =
+\boldsymbol{Q}^{\prime}\\) and \\(\boldsymbol{A} = \boldsymbol{Q}
 \boldsymbol{\Lambda}\_{+}^{1 / 2} \boldsymbol{Q}^{\prime}\\), with
-negative eigenvalues set to zero; with `decomposition = "chol"`,
+negative eigenvalues set to zero (the draws do not depend on the signs
+of the eigenvectors); with `decomposition = "chol"`,
 \\(\boldsymbol{A}\\) is the upper Cholesky factor (the eigenvalue
 decomposition is used if it fails); `decomposition = "svd"` uses the
 singular value decomposition. With `pd = TRUE`, the function stops
@@ -176,16 +177,16 @@ MC(
 )
 #> Monte Carlo Confidence Intervals
 #>                       est     se R    2.5%  97.5%
-#> cp                 0.3796 0.2695 5  0.0821 0.6708
-#> b                  0.4880 0.0889 5  0.4749 0.6736
-#> a                  0.5426 0.3560 5 -0.0026 0.8971
-#> cond~~cond         0.2496 0.0128 5  0.2260 0.2568
-#> reaction~~reaction 1.7760 0.1978 5  1.4029 1.8400
-#> pmi~~pmi           1.7238 0.2483 5  1.4316 2.0547
-#> reaction~1         0.5868 0.4777 5 -0.3956 0.6504
-#> pmi~1              5.3616 0.1764 5  5.1393 5.5821
-#> cond~1             0.4939 0.0413 5  0.4566 0.5488
-#> indirect           0.2648 0.1950 5 -0.0091 0.4848
-#> direct             0.3796 0.2695 5  0.0821 0.6708
-#> total              0.6444 0.2665 5  0.2695 0.8630
+#> cp                 0.3796 0.2650 5 -0.1728 0.4109
+#> b                  0.4880 0.0540 5  0.4790 0.6050
+#> a                  0.5426 0.1965 5  0.2905 0.7656
+#> cond~~cond         0.2496 0.0277 5  0.2406 0.3018
+#> reaction~~reaction 1.7760 0.2672 5  1.4180 2.0875
+#> pmi~~pmi           1.7238 0.1070 5  1.7116 1.9364
+#> reaction~1         0.5868 0.4160 5 -0.0792 0.8789
+#> pmi~1              5.3616 0.0678 5  5.2862 5.4425
+#> cond~1             0.4939 0.0622 5  0.4107 0.5468
+#> indirect           0.2648 0.1016 5  0.1703 0.4224
+#> direct             0.3796 0.2650 5 -0.1728 0.4109
+#> total              0.6444 0.2610 5  0.1592 0.8046
 ```

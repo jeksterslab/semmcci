@@ -59,7 +59,7 @@
                         <h4 data-toc-skip class="author">Ivan Jacob
 Agaloos Pesigan</h4>
             
-            <h4 data-toc-skip class="date">2026-12-06</h4>
+            <h4 data-toc-skip class="date">2026-12-08</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/jeksterslab/semmcci/blob/main/vignettes/methods-mc.Rmd" class="external-link"><code>vignettes/methods-mc.Rmd</code></a></small>
       <div class="d-none name"><code>methods-mc.Rmd</code></div>
@@ -126,15 +126,15 @@ Agaloos Pesigan</h4>
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span>x <span class="op">=</span> <span class="va">unstd</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2333 0.0264 20000 0.1819 0.2849</span></span>
-<span><span class="co">#&gt; b        0.5082 0.0272 20000 0.4553 0.5613</span></span>
+<span><span class="co">#&gt; cp       0.2333 0.0264 20000 0.1817 0.2851</span></span>
+<span><span class="co">#&gt; b        0.5082 0.0272 20000 0.4555 0.5615</span></span>
 <span><span class="co">#&gt; a        0.4820 0.0264 20000 0.4299 0.5337</span></span>
 <span><span class="co">#&gt; Y~~Y     0.5462 0.0244 20000 0.4979 0.5944</span></span>
-<span><span class="co">#&gt; M~~M     0.7527 0.0339 20000 0.6858 0.8187</span></span>
+<span><span class="co">#&gt; M~~M     0.7527 0.0339 20000 0.6859 0.8181</span></span>
 <span><span class="co">#&gt; X~~X     1.0590 0.0000 20000 1.0590 1.0590</span></span>
-<span><span class="co">#&gt; indirect 0.2449 0.0189 20000 0.2089 0.2829</span></span>
-<span><span class="co">#&gt; direct   0.2333 0.0264 20000 0.1819 0.2849</span></span>
-<span><span class="co">#&gt; total    0.4782 0.0266 20000 0.4266 0.5305</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2449 0.0187 20000 0.2095 0.2827</span></span>
+<span><span class="co">#&gt; direct   0.2333 0.0264 20000 0.1817 0.2851</span></span>
+<span><span class="co">#&gt; total    0.4782 0.0265 20000 0.4264 0.5302</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="summary">summary<a class="anchor" aria-label="anchor" href="#summary"></a>
@@ -143,15 +143,15 @@ Agaloos Pesigan</h4>
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">unstd</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2333 0.0264 20000 0.1819 0.2849</span></span>
-<span><span class="co">#&gt; b        0.5082 0.0272 20000 0.4553 0.5613</span></span>
+<span><span class="co">#&gt; cp       0.2333 0.0264 20000 0.1817 0.2851</span></span>
+<span><span class="co">#&gt; b        0.5082 0.0272 20000 0.4555 0.5615</span></span>
 <span><span class="co">#&gt; a        0.4820 0.0264 20000 0.4299 0.5337</span></span>
 <span><span class="co">#&gt; Y~~Y     0.5462 0.0244 20000 0.4979 0.5944</span></span>
-<span><span class="co">#&gt; M~~M     0.7527 0.0339 20000 0.6858 0.8187</span></span>
+<span><span class="co">#&gt; M~~M     0.7527 0.0339 20000 0.6859 0.8181</span></span>
 <span><span class="co">#&gt; X~~X     1.0590 0.0000 20000 1.0590 1.0590</span></span>
-<span><span class="co">#&gt; indirect 0.2449 0.0189 20000 0.2089 0.2829</span></span>
-<span><span class="co">#&gt; direct   0.2333 0.0264 20000 0.1819 0.2849</span></span>
-<span><span class="co">#&gt; total    0.4782 0.0266 20000 0.4266 0.5305</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2449 0.0187 20000 0.2095 0.2827</span></span>
+<span><span class="co">#&gt; direct   0.2333 0.0264 20000 0.1817 0.2851</span></span>
+<span><span class="co">#&gt; total    0.4782 0.0265 20000 0.4264 0.5302</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="coef">coef<a class="anchor" aria-label="anchor" href="#coef"></a>
@@ -169,25 +169,25 @@ Agaloos Pesigan</h4>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">unstd</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                     cp             b             a          Y~~Y          M~~M</span></span>
-<span><span class="co">#&gt; cp        6.975724e-04 -3.570594e-04 -1.739434e-06 -2.065846e-06 -4.029921e-06</span></span>
-<span><span class="co">#&gt; b        -3.570594e-04  7.379603e-04  7.450590e-06 -1.744389e-06  6.618803e-06</span></span>
-<span><span class="co">#&gt; a        -1.739434e-06  7.450590e-06  6.982971e-04  8.322624e-06  5.021764e-06</span></span>
-<span><span class="co">#&gt; Y~~Y     -2.065846e-06 -1.744389e-06  8.322624e-06  5.962836e-04 -4.504744e-06</span></span>
-<span><span class="co">#&gt; M~~M     -4.029921e-06  6.618803e-06  5.021764e-06 -4.504744e-06  1.148370e-03</span></span>
+<span><span class="co">#&gt; cp        6.961761e-04 -3.603044e-04  5.155423e-06  3.348887e-06 -1.820119e-06</span></span>
+<span><span class="co">#&gt; b        -3.603044e-04  7.416505e-04 -6.323205e-06 -7.934711e-07 -7.032800e-07</span></span>
+<span><span class="co">#&gt; a         5.155423e-06 -6.323205e-06  6.982971e-04 -8.322624e-06 -6.872773e-06</span></span>
+<span><span class="co">#&gt; Y~~Y      3.348887e-06 -7.934711e-07 -8.322624e-06  5.962836e-04 -4.825781e-06</span></span>
+<span><span class="co">#&gt; M~~M     -1.820119e-06 -7.032800e-07 -6.872773e-06 -4.825781e-06  1.150664e-03</span></span>
 <span><span class="co">#&gt; X~~X      0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00</span></span>
-<span><span class="co">#&gt; indirect -1.732775e-04  3.596423e-04  3.587136e-04  3.238946e-06  5.999042e-06</span></span>
-<span><span class="co">#&gt; direct    6.975724e-04 -3.570594e-04 -1.739434e-06 -2.065846e-06 -4.029921e-06</span></span>
-<span><span class="co">#&gt; total     5.242949e-04  2.582857e-06  3.569742e-04  1.173101e-06  1.969122e-06</span></span>
-<span><span class="co">#&gt;          X~~X      indirect        direct        total</span></span>
-<span><span class="co">#&gt; cp          0 -1.732775e-04  6.975724e-04 5.242949e-04</span></span>
-<span><span class="co">#&gt; b           0  3.596423e-04 -3.570594e-04 2.582857e-06</span></span>
-<span><span class="co">#&gt; a           0  3.587136e-04 -1.739434e-06 3.569742e-04</span></span>
-<span><span class="co">#&gt; Y~~Y        0  3.238946e-06 -2.065846e-06 1.173101e-06</span></span>
-<span><span class="co">#&gt; M~~M        0  5.999042e-06 -4.029921e-06 1.969122e-06</span></span>
-<span><span class="co">#&gt; X~~X        0  0.000000e+00  0.000000e+00 0.000000e+00</span></span>
-<span><span class="co">#&gt; indirect    0  3.563726e-04 -1.732775e-04 1.830951e-04</span></span>
-<span><span class="co">#&gt; direct      0 -1.732775e-04  6.975724e-04 5.242949e-04</span></span>
-<span><span class="co">#&gt; total       0  1.830951e-04  5.242949e-04 7.073900e-04</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect -1.712868e-04  3.546417e-04  3.516357e-04 -4.773573e-06 -3.840864e-06</span></span>
+<span><span class="co">#&gt; direct    6.961761e-04 -3.603044e-04  5.155423e-06  3.348887e-06 -1.820119e-06</span></span>
+<span><span class="co">#&gt; total     5.248893e-04 -5.662702e-06  3.567912e-04 -1.424685e-06 -5.660983e-06</span></span>
+<span><span class="co">#&gt;          X~~X      indirect        direct         total</span></span>
+<span><span class="co">#&gt; cp          0 -1.712868e-04  6.961761e-04  5.248893e-04</span></span>
+<span><span class="co">#&gt; b           0  3.546417e-04 -3.603044e-04 -5.662702e-06</span></span>
+<span><span class="co">#&gt; a           0  3.516357e-04  5.155423e-06  3.567912e-04</span></span>
+<span><span class="co">#&gt; Y~~Y        0 -4.773573e-06  3.348887e-06 -1.424685e-06</span></span>
+<span><span class="co">#&gt; M~~M        0 -3.840864e-06 -1.820119e-06 -5.660983e-06</span></span>
+<span><span class="co">#&gt; X~~X        0  0.000000e+00  0.000000e+00  0.000000e+00</span></span>
+<span><span class="co">#&gt; indirect    0  3.502490e-04 -1.712868e-04  1.789623e-04</span></span>
+<span><span class="co">#&gt; direct      0 -1.712868e-04  6.961761e-04  5.248893e-04</span></span>
+<span><span class="co">#&gt; total       0  1.789623e-04  5.248893e-04  7.038516e-04</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="confint">confint<a class="anchor" aria-label="anchor" href="#confint"></a>
@@ -195,15 +195,15 @@ Agaloos Pesigan</h4>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">unstd</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; cp       0.1819362 0.2849104</span></span>
-<span><span class="co">#&gt; b        0.4552649 0.5613296</span></span>
+<span><span class="co">#&gt; cp       0.1816624 0.2850890</span></span>
+<span><span class="co">#&gt; b        0.4554785 0.5615465</span></span>
 <span><span class="co">#&gt; a        0.4299410 0.5337397</span></span>
-<span><span class="co">#&gt; Y~~Y     0.4978953 0.5944022</span></span>
-<span><span class="co">#&gt; M~~M     0.6857891 0.8187138</span></span>
+<span><span class="co">#&gt; Y~~Y     0.4979155 0.5944224</span></span>
+<span><span class="co">#&gt; M~~M     0.6859388 0.8180804</span></span>
 <span><span class="co">#&gt; X~~X     1.0589562 1.0589562</span></span>
-<span><span class="co">#&gt; indirect 0.2089015 0.2828801</span></span>
-<span><span class="co">#&gt; direct   0.1819362 0.2849104</span></span>
-<span><span class="co">#&gt; total    0.4265603 0.5304892</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2094630 0.2826620</span></span>
+<span><span class="co">#&gt; direct   0.1816624 0.2850890</span></span>
+<span><span class="co">#&gt; total    0.4264110 0.5302372</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level3">
@@ -225,15 +225,15 @@ Agaloos Pesigan</h4>
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span>x <span class="op">=</span> <span class="va">std</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Standardized Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2422 0.0266 20000 0.1889 0.2937</span></span>
-<span><span class="co">#&gt; b        0.5123 0.0246 20000 0.4631 0.5601</span></span>
-<span><span class="co">#&gt; a        0.4963 0.0239 20000 0.4488 0.5427</span></span>
-<span><span class="co">#&gt; Y~~Y     0.5558 0.0235 20000 0.5093 0.6006</span></span>
-<span><span class="co">#&gt; M~~M     0.7537 0.0237 20000 0.7055 0.7986</span></span>
+<span><span class="co">#&gt; cp       0.2422 0.0267 20000 0.1898 0.2937</span></span>
+<span><span class="co">#&gt; b        0.5123 0.0245 20000 0.4638 0.5595</span></span>
+<span><span class="co">#&gt; a        0.4963 0.0239 20000 0.4480 0.5413</span></span>
+<span><span class="co">#&gt; Y~~Y     0.5558 0.0234 20000 0.5094 0.6012</span></span>
+<span><span class="co">#&gt; M~~M     0.7537 0.0236 20000 0.7070 0.7993</span></span>
 <span><span class="co">#&gt; X~~X     1.0000 0.0000 20000 1.0000 1.0000</span></span>
-<span><span class="co">#&gt; indirect 0.2542 0.0176 20000 0.2204 0.2892</span></span>
-<span><span class="co">#&gt; direct   0.2422 0.0266 20000 0.1889 0.2937</span></span>
-<span><span class="co">#&gt; total    0.4964 0.0238 20000 0.4485 0.5415</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2542 0.0174 20000 0.2207 0.2885</span></span>
+<span><span class="co">#&gt; direct   0.2422 0.0267 20000 0.1898 0.2937</span></span>
+<span><span class="co">#&gt; total    0.4964 0.0239 20000 0.4478 0.5416</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="summary-1">summary<a class="anchor" aria-label="anchor" href="#summary-1"></a>
@@ -242,15 +242,15 @@ Agaloos Pesigan</h4>
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">std</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Standardized Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2422 0.0266 20000 0.1889 0.2937</span></span>
-<span><span class="co">#&gt; b        0.5123 0.0246 20000 0.4631 0.5601</span></span>
-<span><span class="co">#&gt; a        0.4963 0.0239 20000 0.4488 0.5427</span></span>
-<span><span class="co">#&gt; Y~~Y     0.5558 0.0235 20000 0.5093 0.6006</span></span>
-<span><span class="co">#&gt; M~~M     0.7537 0.0237 20000 0.7055 0.7986</span></span>
+<span><span class="co">#&gt; cp       0.2422 0.0267 20000 0.1898 0.2937</span></span>
+<span><span class="co">#&gt; b        0.5123 0.0245 20000 0.4638 0.5595</span></span>
+<span><span class="co">#&gt; a        0.4963 0.0239 20000 0.4480 0.5413</span></span>
+<span><span class="co">#&gt; Y~~Y     0.5558 0.0234 20000 0.5094 0.6012</span></span>
+<span><span class="co">#&gt; M~~M     0.7537 0.0236 20000 0.7070 0.7993</span></span>
 <span><span class="co">#&gt; X~~X     1.0000 0.0000 20000 1.0000 1.0000</span></span>
-<span><span class="co">#&gt; indirect 0.2542 0.0176 20000 0.2204 0.2892</span></span>
-<span><span class="co">#&gt; direct   0.2422 0.0266 20000 0.1889 0.2937</span></span>
-<span><span class="co">#&gt; total    0.4964 0.0238 20000 0.4485 0.5415</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2542 0.0174 20000 0.2207 0.2885</span></span>
+<span><span class="co">#&gt; direct   0.2422 0.0267 20000 0.1898 0.2937</span></span>
+<span><span class="co">#&gt; total    0.4964 0.0239 20000 0.4478 0.5416</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="coef-1">coef<a class="anchor" aria-label="anchor" href="#coef-1"></a>
@@ -268,25 +268,25 @@ Agaloos Pesigan</h4>
 <div class="sourceCode" id="cb16"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">std</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                     cp             b             a          Y~~Y          M~~M</span></span>
-<span><span class="co">#&gt; cp        7.100825e-04 -4.637193e-04  4.948070e-06 -1.184335e-04 -5.049102e-06</span></span>
-<span><span class="co">#&gt; b        -4.637193e-04  6.044016e-04  2.165300e-05 -3.090462e-04 -2.144189e-05</span></span>
-<span><span class="co">#&gt; a         4.948070e-06  2.165300e-05  5.714927e-04 -1.733123e-04 -5.663971e-04</span></span>
-<span><span class="co">#&gt; Y~~Y     -1.184335e-04 -3.090462e-04 -1.733123e-04  5.506187e-04  1.719033e-04</span></span>
-<span><span class="co">#&gt; M~~M     -5.049102e-06 -2.144189e-05 -5.663971e-04  1.719033e-04  5.620164e-04</span></span>
-<span><span class="co">#&gt; X~~X      3.875856e-20 -3.367671e-20 -2.753627e-20  1.045466e-20  2.638640e-20</span></span>
-<span><span class="co">#&gt; indirect -2.275005e-04  3.109640e-04  3.033923e-04 -2.420373e-04 -3.007074e-04</span></span>
-<span><span class="co">#&gt; direct    7.100825e-04 -4.637193e-04  4.948070e-06 -1.184335e-04 -5.049102e-06</span></span>
-<span><span class="co">#&gt; total     4.825821e-04 -1.527552e-04  3.083403e-04 -3.604708e-04 -3.057566e-04</span></span>
+<span><span class="co">#&gt; cp        7.150233e-04 -4.628038e-04  1.428486e-05 -1.273583e-04 -1.440303e-05</span></span>
+<span><span class="co">#&gt; b        -4.628038e-04  5.981034e-04  1.307174e-05 -2.995517e-04 -1.281375e-05</span></span>
+<span><span class="co">#&gt; a         1.428486e-05  1.307174e-05  5.693001e-04 -1.715516e-04 -5.630620e-04</span></span>
+<span><span class="co">#&gt; Y~~Y     -1.273583e-04 -2.995517e-04 -1.715516e-04  5.472716e-04  1.698217e-04</span></span>
+<span><span class="co">#&gt; M~~M     -1.440303e-05 -1.281375e-05 -5.630620e-04  1.698217e-04  5.575578e-04</span></span>
+<span><span class="co">#&gt; X~~X      1.316890e-21 -1.746173e-20  8.184454e-21  1.851346e-20 -7.536015e-21</span></span>
+<span><span class="co">#&gt; indirect -2.225116e-04  3.034663e-04  2.978328e-04 -2.361566e-04 -2.945241e-04</span></span>
+<span><span class="co">#&gt; direct    7.150233e-04 -4.628038e-04  1.428486e-05 -1.273583e-04 -1.440303e-05</span></span>
+<span><span class="co">#&gt; total     4.925117e-04 -1.593375e-04  3.121177e-04 -3.635149e-04 -3.089271e-04</span></span>
 <span><span class="co">#&gt;                   X~~X      indirect        direct         total</span></span>
-<span><span class="co">#&gt; cp        3.875856e-20 -2.275005e-04  7.100825e-04  4.825821e-04</span></span>
-<span><span class="co">#&gt; b        -3.367671e-20  3.109640e-04 -4.637193e-04 -1.527552e-04</span></span>
-<span><span class="co">#&gt; a        -2.753627e-20  3.033923e-04  4.948070e-06  3.083403e-04</span></span>
-<span><span class="co">#&gt; Y~~Y      1.045466e-20 -2.420373e-04 -1.184335e-04 -3.604708e-04</span></span>
-<span><span class="co">#&gt; M~~M      2.638640e-20 -3.007074e-04 -5.049102e-06 -3.057566e-04</span></span>
-<span><span class="co">#&gt; X~~X      8.387613e-33 -3.075836e-20  3.875856e-20  8.000202e-21</span></span>
-<span><span class="co">#&gt; indirect -3.075836e-20  3.099932e-04 -2.275005e-04  8.249279e-05</span></span>
-<span><span class="co">#&gt; direct    3.875856e-20 -2.275005e-04  7.100825e-04  4.825821e-04</span></span>
-<span><span class="co">#&gt; total     8.000202e-21  8.249279e-05  4.825821e-04  5.650749e-04</span></span></code></pre></div>
+<span><span class="co">#&gt; cp        1.316890e-21 -2.225116e-04  7.150233e-04  4.925117e-04</span></span>
+<span><span class="co">#&gt; b        -1.746173e-20  3.034663e-04 -4.628038e-04 -1.593375e-04</span></span>
+<span><span class="co">#&gt; a         8.184454e-21  2.978328e-04  1.428486e-05  3.121177e-04</span></span>
+<span><span class="co">#&gt; Y~~Y      1.851346e-20 -2.361566e-04 -1.273583e-04 -3.635149e-04</span></span>
+<span><span class="co">#&gt; M~~M     -7.536015e-21 -2.945241e-04 -1.440303e-05 -3.089271e-04</span></span>
+<span><span class="co">#&gt; X~~X      8.610724e-33 -3.636262e-21  1.316890e-21 -2.319372e-21</span></span>
+<span><span class="co">#&gt; indirect -3.636262e-21  3.033333e-04 -2.225116e-04  8.082170e-05</span></span>
+<span><span class="co">#&gt; direct    1.316890e-21 -2.225116e-04  7.150233e-04  4.925117e-04</span></span>
+<span><span class="co">#&gt; total    -2.319372e-21  8.082170e-05  4.925117e-04  5.733334e-04</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="confint-1">confint<a class="anchor" aria-label="anchor" href="#confint-1"></a>
@@ -294,15 +294,15 @@ Agaloos Pesigan</h4>
 <div class="sourceCode" id="cb17"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">stats</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/r/stats/confint.html" class="external-link">confint</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">std</span>, level <span class="op">=</span> <span class="fl">0.95</span><span class="op">)</span></span>
 <span><span class="co">#&gt;              2.5 %    97.5 %</span></span>
-<span><span class="co">#&gt; cp       0.1888765 0.2936924</span></span>
-<span><span class="co">#&gt; b        0.4630861 0.5601017</span></span>
-<span><span class="co">#&gt; a        0.4487895 0.5426725</span></span>
-<span><span class="co">#&gt; Y~~Y     0.5093227 0.6006292</span></span>
-<span><span class="co">#&gt; M~~M     0.7055066 0.7985880</span></span>
+<span><span class="co">#&gt; cp       0.1898393 0.2937079</span></span>
+<span><span class="co">#&gt; b        0.4638045 0.5594673</span></span>
+<span><span class="co">#&gt; a        0.4479579 0.5413155</span></span>
+<span><span class="co">#&gt; Y~~Y     0.5094267 0.6012390</span></span>
+<span><span class="co">#&gt; M~~M     0.7069775 0.7993337</span></span>
 <span><span class="co">#&gt; X~~X     1.0000000 1.0000000</span></span>
-<span><span class="co">#&gt; indirect 0.2204020 0.2892089</span></span>
-<span><span class="co">#&gt; direct   0.1888765 0.2936924</span></span>
-<span><span class="co">#&gt; total    0.4484560 0.5414976</span></span></code></pre></div>
+<span><span class="co">#&gt; indirect 0.2207164 0.2884540</span></span>
+<span><span class="co">#&gt; direct   0.1898393 0.2937079</span></span>
+<span><span class="co">#&gt; total    0.4478156 0.5415695</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">

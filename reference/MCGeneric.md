@@ -107,15 +107,16 @@ Monte Carlo draws are \$\$\hat{\boldsymbol{\theta}}^{\ast}\_{r} =
 \\(\boldsymbol{A}^{\prime} \boldsymbol{A} = \hat{\boldsymbol{V}}\\).
 With `decomposition = "eigen"`, \\(\hat{\boldsymbol{V}} = \boldsymbol{Q}
 \boldsymbol{\Lambda} \boldsymbol{Q}^{\prime}\\) and \\(\boldsymbol{A} =
-\boldsymbol{\Lambda}\_{+}^{1 / 2} \boldsymbol{Q}^{\prime}\\), with
-negative eigenvalues set to zero; with `decomposition = "chol"`,
-\\(\boldsymbol{A}\\) is the upper Cholesky factor (the eigenvalue
-decomposition is used if it fails); `decomposition = "svd"` uses the
-singular value decomposition. With `pd = TRUE`, the function stops
-unless every eigenvalue \\(\lambda\_{l} \geq - \mathrm{tol} \left\|
-\lambda\_{1} \right\|\\). A defined parameter \\(\phi = h \left(
-\boldsymbol{\theta} \right)\\), given by an expression in `def`, has the
-draws \\(\hat{\phi}^{\ast}\_{r} = h \left(
+\boldsymbol{Q} \boldsymbol{\Lambda}\_{+}^{1 / 2}
+\boldsymbol{Q}^{\prime}\\), with negative eigenvalues set to zero (the
+draws do not depend on the signs of the eigenvectors); with
+`decomposition = "chol"`, \\(\boldsymbol{A}\\) is the upper Cholesky
+factor (the eigenvalue decomposition is used if it fails);
+`decomposition = "svd"` uses the singular value decomposition. With
+`pd = TRUE`, the function stops unless every eigenvalue \\(\lambda\_{l}
+\geq - \mathrm{tol} \left\| \lambda\_{1} \right\|\\). A defined
+parameter \\(\phi = h \left( \boldsymbol{\theta} \right)\\), given by an
+expression in `def`, has the draws \\(\hat{\phi}^{\ast}\_{r} = h \left(
 \hat{\boldsymbol{\theta}}^{\ast}\_{r} \right)\\). The confidence
 intervals are the percentile intervals \\(\left\[ \hat{G}^{-1} \left(
 \alpha / 2 \right), \hat{G}^{-1} \left( 1 - \alpha / 2 \right)
@@ -181,7 +182,7 @@ MCGeneric(
     "cp + (a * b)"
   )
 )
-#>                 est     se R    2.5%  97.5%
-#> a * b        0.1730 0.1408 5 -0.0086 0.3181
-#> cp + (a * b) 0.4381 0.2928 5  0.2206 0.9274
+#>                 est     se R   2.5%  97.5%
+#> a * b        0.1730 0.1469 5 0.0821 0.4159
+#> cp + (a * b) 0.4381 0.2931 5 0.1222 0.8310
 ```
