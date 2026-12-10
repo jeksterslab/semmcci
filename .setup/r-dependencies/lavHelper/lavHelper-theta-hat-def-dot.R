@@ -13,10 +13,12 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper parameters internal
 #' @noRd
-.ThetaHatDef <- function(object,
-                         thetahat_est,
-                         thetahat_names_free,
-                         thetahat_names) {
+.ThetaHatDef <- function(
+  object,
+  thetahat_est,
+  thetahat_names_free,
+  thetahat_names
+) {
   thetahat_fixed <- thetahat_def <- thetahat_cin <- thetahat_ceq <- rep(
     x = NA,
     times = length(x = thetahat_est)

@@ -21,10 +21,12 @@
 #' @family Confidence Intervals Functions
 #' @keywords nBootstrap ci internal
 #' @noRd
-.CIFormat <- function(thetahatstar,
-                      thetahat,
-                      probs,
-                      ci) {
+.CIFormat <- function(
+  thetahatstar,
+  thetahat,
+  probs,
+  ci
+) {
   out <- c(
     thetahat,
     stats::sd(x = thetahatstar),

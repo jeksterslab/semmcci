@@ -18,10 +18,12 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc internal
 #' @noRd
-.MCFuncApply <- function(X,
-                         FUN,
-                         ...,
-                         ncores = NULL) {
+.MCFuncApply <- function(
+  X,
+  FUN,
+  ...,
+  ncores = NULL
+) {
   par <- FALSE
   if (!is.null(x = ncores)) {
     ncores <- as.integer(x = ncores)

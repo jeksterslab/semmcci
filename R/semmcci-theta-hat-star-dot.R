@@ -34,12 +34,14 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci parameters standardized internal
 #' @noRd
-.ThetaHatStar <- function(R = 20000L,
-                          scale,
-                          location,
-                          decomposition = "eigen",
-                          pd = TRUE,
-                          tol = 1e-06) {
+.ThetaHatStar <- function(
+  R = 20000L,
+  scale,
+  location,
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06
+) {
   if (pd) {
     mat <- eigen(
       x = scale,

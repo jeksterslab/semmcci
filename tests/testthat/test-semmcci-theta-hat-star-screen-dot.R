@@ -1,8 +1,7 @@
 ## ---- test-semmcci-theta-hat-star-screen-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     message(text)
     testthat::skip_on_cran()
     location <- c(

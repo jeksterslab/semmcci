@@ -116,8 +116,10 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc
 #' @export
-MCStd <- function(mc,
-                  alpha = c(0.001, 0.01, 0.05)) {
+MCStd <- function(
+  mc,
+  alpha = c(0.001, 0.01, 0.05)
+) {
   stopifnot(
     inherits(
       x = mc,

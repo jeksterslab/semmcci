@@ -21,8 +21,10 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper parameters internal
 #' @noRd
-.ThetaHat <- function(object,
-                      est = NULL) {
+.ThetaHat <- function(
+  object,
+  est = NULL
+) {
   # extract all estimates including fixed parameters
   thetahat_names_free <- names(
     x = lavaan::coef(object = object)

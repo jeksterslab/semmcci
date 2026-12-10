@@ -1,10 +1,7 @@
 ## ---- test-semmcci-mc-latent-med-defined
 lapply(
   X = 1,
-  FUN = function(i,
-                 R,
-                 tol,
-                 text) {
+  FUN = function(i, R, tol, text) {
     message(text)
 
     set.seed(seed = 42)

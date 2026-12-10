@@ -1,9 +1,7 @@
 ## ---- test-semmcci-mc-methods
 lapply(
   X = 1,
-  FUN = function(i,
-                 R,
-                 text) {
+  FUN = function(i, R, text) {
     message(text)
 
     set.seed(seed = 42)

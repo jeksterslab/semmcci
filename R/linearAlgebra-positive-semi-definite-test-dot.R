@@ -35,8 +35,10 @@
 #' @family Linear Algebra Functions
 #' @keywords linearAlgebra test internal
 #' @noRd
-.TestPositiveSemiDefinite <- function(eigen,
-                                      tol = 1e-06) {
+.TestPositiveSemiDefinite <- function(
+  eigen,
+  tol = 1e-06
+) {
   all(
     eigen$values >= -tol * abs(
       x = eigen$values[1L]

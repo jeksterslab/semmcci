@@ -1,11 +1,7 @@
 ## ---- test-semmcci-mc-func-simple-med
 lapply(
   X = 1,
-  FUN = function(i,
-                 n,
-                 R,
-                 tol,
-                 text) {
+  FUN = function(i, n, R, tol, text) {
     message(text)
 
     set.seed(seed = 42)

@@ -16,10 +16,12 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random location internal
 #' @noRd
-.Location <- function(X,
-                      location,
-                      n,
-                      k) {
+.Location <- function(
+  X,
+  location,
+  n,
+  k
+) {
   X + rep(
     x = location,
     times = rep(

@@ -49,10 +49,12 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.ARIV <- function(between,
-                  within,
-                  M,
-                  k) {
+.ARIV <- function(
+  between,
+  within,
+  M,
+  k
+) {
   (
     (
       1 + (

@@ -1,11 +1,7 @@
 ## ---- test-semmcci-mc-simple-med-defined-inequality
 lapply(
   X = 1,
-  FUN = function(i,
-                 n,
-                 R,
-                 tol,
-                 text) {
+  FUN = function(i, n, R, tol, text) {
     message(text)
 
     set.seed(seed = 42)

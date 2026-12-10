@@ -1,8 +1,7 @@
 ## ---- test-semmcci-psd
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     message(text)
 
     set.seed(seed = 42)

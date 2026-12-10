@@ -15,9 +15,11 @@
 #' @family Confidence Intervals Functions
 #' @keywords nBootstrap ci internal
 #' @noRd
-.PCCI <- function(thetahatstar,
-                  thetahat,
-                  probs) {
+.PCCI <- function(
+  thetahatstar,
+  thetahat,
+  probs
+) {
   thetahatstar <- as.vector(x = thetahatstar)
   thetahatstar <- thetahatstar[stats::complete.cases(thetahatstar)]
   # type 7 quantiles in C++ (the arithmetic of stats::quantile())

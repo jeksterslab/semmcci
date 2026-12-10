@@ -14,8 +14,10 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper matrix standardized internal
 #' @noRd
-.StdLav <- function(est,
-                    object) {
+.StdLav <- function(
+  est,
+  object
+) {
   lav_model <- object@Model
 
   # Set parameters

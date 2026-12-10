@@ -22,8 +22,10 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random eigen internal
 #' @noRd
-.RandomGaussianEigen <- function(Z,
-                                 eigen) {
+.RandomGaussianEigen <- function(
+  Z,
+  eigen
+) {
   # symmetric square root: the signs of the eigenvectors are arbitrary
   # (they can change with the number of BLAS threads) and cancel here
   Z %*% (

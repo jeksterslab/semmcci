@@ -13,9 +13,11 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper matrix internal
 #' @noRd
-.RAM2Lav <- function(ram,
-                     lav_mod,
-                     standardized = FALSE) {
+.RAM2Lav <- function(
+  ram,
+  lav_mod,
+  standardized = FALSE
+) {
   ov_names <- rownames(x = lav_mod$theta)
   lv_names <- rownames(x = lav_mod$psi)
   lv_names <- lv_names[!(lv_names %in% ov_names)]

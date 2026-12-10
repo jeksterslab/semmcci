@@ -34,15 +34,17 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci parameters internal
 #' @noRd
-.ThetaHatStarScreen <- function(R = 20000L,
-                                scale,
-                                location,
-                                screen,
-                                append = NULL,
-                                decomposition = "eigen",
-                                pd = TRUE,
-                                tol = 1e-06,
-                                iter = 1000L) {
+.ThetaHatStarScreen <- function(
+  R = 20000L,
+  scale,
+  location,
+  screen,
+  append = NULL,
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  iter = 1000L
+) {
   draws <- .ThetaHatStar(
     R = R,
     scale = scale,

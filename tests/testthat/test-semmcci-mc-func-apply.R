@@ -1,8 +1,7 @@
 ## ---- test-semmcci-mc-func-apply
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     message(text)
 
     testthat::skip_on_cran()
@@ -52,6 +51,16 @@ lapply(
             FUN = func,
             k = 2,
             ncores = 2L
+          ),
+          expected = expected
+        )
+        # more cores than the machine has: capped at the available cores
+        testthat::expect_identical(
+          object = semmcci:::.MCFuncApply(
+            X = x,
+            FUN = func,
+            k = 2,
+            ncores = 100000L
           ),
           expected = expected
         )

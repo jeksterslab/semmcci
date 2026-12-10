@@ -15,8 +15,10 @@
 #' @family Random Gaussian Functions
 #' @keywords randomGaussian random svd internal
 #' @noRd
-.RandomGaussianSVD <- function(Z,
-                               svd) {
+.RandomGaussianSVD <- function(
+  Z,
+  svd
+) {
   # multiply the small k by k matrices first:
   # O(n k^2) instead of two n by k products
   Z %*% (

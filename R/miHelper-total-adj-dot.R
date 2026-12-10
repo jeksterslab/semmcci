@@ -33,7 +33,9 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.TotalAdj <- function(ariv,
-                      within) {
+.TotalAdj <- function(
+  ariv,
+  within
+) {
   (1 + ariv) * within
 }

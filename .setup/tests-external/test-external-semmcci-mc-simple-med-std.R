@@ -1,12 +1,7 @@
 ## ---- test-external-semmcci-mc-simple-med-std
 lapply(
   X = 1,
-  FUN = function(i,
-                 n,
-                 R,
-                 alpha,
-                 tol,
-                 text) {
+  FUN = function(i, n, R, alpha, tol, text) {
     message(text)
     column_names <- c(
       "est",
