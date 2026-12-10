@@ -6,10 +6,10 @@ rproject_version <- "0.0.95"
 # the image: CI runs `image` (a digest), or `image_name`:latest
 # when it has no digest; packages the image lacks come from the
 # Posit Package Manager snapshot of `snapshot`
-image <- "docker.io/ijapesigan/docs@sha256:9caed894d1a35c0b8e2d3359a4b0ae8eaccfc320e36e6e061987964a5f11c116"
+image <- "docker.io/ijapesigan/docs@sha256:486c7e1bddcdc1be400710ca5538361e6d883e692e8041f762dcc58ceb9ed357"
 image_name <- "docker.io/ijapesigan/docs"
-snapshot <- "2026-12-06"
+snapshot <- "2026-12-08"
 r_version <- "4.6.2"
 # packages the project adds (project.R): version or commit
-extra_cran <- c("lavaan" = "0.7-3", "mice" = "3.20.0", "Amelia" = "1.8.3", "psych" = "2.6.9", "bmemLavaan" = "0.7")
+extra_cran <- c("lavaan" = "0.7-4", "mice" = "3.20.0", "Amelia" = "1.8.3", "psych" = "2.6.9", "bmemLavaan" = "0.7")
 extra_github <- c()
