@@ -68,10 +68,12 @@
 #'
 #' @keywords methods
 #' @export
-print.semmcci <- function(x,
-                          alpha = NULL,
-                          digits = 4,
-                          ...) {
+print.semmcci <- function(
+  x,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   print.summary.semmcci(
     summary.semmcci(
       object = x,
@@ -152,10 +154,12 @@ print.semmcci <- function(x,
 #'
 #' @keywords methods
 #' @export
-summary.semmcci <- function(object,
-                            alpha = NULL,
-                            digits = 4,
-                            ...) {
+summary.semmcci <- function(
+  object,
+  alpha = NULL,
+  digits = 4,
+  ...
+) {
   ci <- .MCCI(
     object = object,
     alpha = alpha
@@ -187,8 +191,10 @@ summary.semmcci <- function(object,
 #' @noRd
 #' @keywords internal
 #' @exportS3Method print summary.semmcci
-print.summary.semmcci <- function(x,
-                                  ...) {
+print.summary.semmcci <- function(
+  x,
+  ...
+) {
   print_summary <- attr(
     x = x,
     which = "print_summary"
@@ -275,8 +281,10 @@ print.summary.semmcci <- function(x,
 #'
 #' @keywords methods
 #' @export
-coef.semmcci <- function(object,
-                         ...) {
+coef.semmcci <- function(
+  object,
+  ...
+) {
   object$thetahat$est
 }
 
@@ -346,8 +354,10 @@ coef.semmcci <- function(object,
 #'
 #' @keywords methods
 #' @export
-vcov.semmcci <- function(object,
-                         ...) {
+vcov.semmcci <- function(
+  object,
+  ...
+) {
   stats::var(
     x = object$thetahatstar
   )
@@ -423,10 +433,12 @@ vcov.semmcci <- function(object,
 #'
 #' @keywords methods
 #' @export
-confint.semmcci <- function(object,
-                            parm = NULL,
-                            level = 0.95,
-                            ...) {
+confint.semmcci <- function(
+  object,
+  parm = NULL,
+  level = 0.95,
+  ...
+) {
   ci <- .MCCI(
     object = object,
     alpha = 1 - level[1]

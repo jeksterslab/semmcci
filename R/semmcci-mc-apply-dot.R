@@ -22,9 +22,11 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc internal
 #' @noRd
-.MCApply <- function(X,
-                     FUN,
-                     p = NULL) {
+.MCApply <- function(
+  X,
+  FUN,
+  p = NULL
+) {
   n <- dim(x = X)[1]
   fast <- tryCatch(
     expr = {

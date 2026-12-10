@@ -105,17 +105,19 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc
 #' @export
-MCFunc <- function(coef,
-                   vcov,
-                   func,
-                   ...,
-                   R = 20000L,
-                   alpha = c(0.001, 0.01, 0.05),
-                   decomposition = "eigen",
-                   pd = TRUE,
-                   tol = 1e-06,
-                   seed = NULL,
-                   ncores = NULL) {
+MCFunc <- function(
+  coef,
+  vcov,
+  func,
+  ...,
+  R = 20000L,
+  alpha = c(0.001, 0.01, 0.05),
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  seed = NULL,
+  ncores = NULL
+) {
   args <- list(
     coef = coef,
     vcov = vcov,

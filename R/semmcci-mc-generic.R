@@ -116,14 +116,16 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc
 #' @export
-MCGeneric <- function(object,
-                      def,
-                      R = 20000L,
-                      alpha = c(0.001, 0.01, 0.05),
-                      decomposition = "eigen",
-                      pd = TRUE,
-                      tol = 1e-06,
-                      seed = NULL) {
+MCGeneric <- function(
+  object,
+  def,
+  R = 20000L,
+  alpha = c(0.001, 0.01, 0.05),
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  seed = NULL
+) {
   args <- list(
     lav = NA,
     R = R,
@@ -146,7 +148,8 @@ MCGeneric <- function(object,
   def_vars <- unique(
     x = unlist(
       x = sapply(
-        X = defs_exp, FUN = all.vars
+        X = defs_exp,
+        FUN = all.vars
       )
     )
   )
@@ -186,8 +189,10 @@ MCGeneric <- function(object,
   ### single replication
   thetahatstar_orig <- thetahatstar$thetahatstar
   var_names <- colnames(x = thetahatstar_orig)
-  foo <- function(def,
-                  thetahat) {
+  foo <- function(
+    def,
+    thetahat
+  ) {
     names(x = thetahat) <- var_names
     env <- list2env(
       x = as.list(x = thetahat)

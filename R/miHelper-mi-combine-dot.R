@@ -137,11 +137,13 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.MICombine <- function(coefs,
-                       vcovs,
-                       M,
-                       k,
-                       adj = FALSE) {
+.MICombine <- function(
+  coefs,
+  vcovs,
+  M,
+  k,
+  adj = FALSE
+) {
   est <- colMeans(
     x = do.call(
       what = "rbind",

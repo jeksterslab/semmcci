@@ -1,10 +1,7 @@
 ## ---- test-semmcci-smoke
 lapply(
   X = 1,
-  FUN = function(i,
-                 n,
-                 R,
-                 text) {
+  FUN = function(i, n, R, text) {
     message(text)
 
     testthat::test_that(

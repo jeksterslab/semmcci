@@ -22,8 +22,10 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc internal
 #' @noRd
-.MCCI <- function(object,
-                  alpha = NULL) {
+.MCCI <- function(
+  object,
+  alpha = NULL
+) {
   thetahatstar <- object$thetahatstar
   thetahat <- object$thetahat
   if (is.null(x = alpha)) {

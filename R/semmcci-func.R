@@ -101,12 +101,14 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc
 #' @export
-Func <- function(coef,
-                 func,
-                 ...,
-                 est,
-                 alpha = c(0.001, 0.01, 0.05),
-                 ncores = NULL) {
+Func <- function(
+  coef,
+  func,
+  ...,
+  est,
+  alpha = c(0.001, 0.01, 0.05),
+  ncores = NULL
+) {
   args <- list(
     coef = coef,
     func = func,

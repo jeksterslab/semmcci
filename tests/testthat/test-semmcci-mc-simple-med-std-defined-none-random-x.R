@@ -1,10 +1,7 @@
 ## ---- test-semmcci-mc-simple-med-std-defined-none-random-x
 lapply(
   X = 1,
-  FUN = function(i,
-                 n,
-                 R,
-                 text) {
+  FUN = function(i, n, R, text) {
     message(text)
 
     set.seed(seed = 42)

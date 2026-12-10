@@ -128,13 +128,15 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc
 #' @export
-MC <- function(lav,
-               R = 20000L,
-               alpha = c(0.001, 0.01, 0.05),
-               decomposition = "eigen",
-               pd = TRUE,
-               tol = 1e-06,
-               seed = NULL) {
+MC <- function(
+  lav,
+  R = 20000L,
+  alpha = c(0.001, 0.01, 0.05),
+  decomposition = "eigen",
+  pd = TRUE,
+  tol = 1e-06,
+  seed = NULL
+) {
   stopifnot(
     inherits(
       x = lav,

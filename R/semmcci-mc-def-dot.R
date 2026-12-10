@@ -12,9 +12,11 @@
 #' @family Monte Carlo in Structural Equation Modeling Functions
 #' @keywords semmcci mc def internal
 #' @noRd
-.MCDef <- function(object,
-                   thetahat,
-                   thetahatstar_orig) {
+.MCDef <- function(
+  object,
+  thetahat,
+  thetahatstar_orig
+) {
   # generate defined parameters
   if (length(x = thetahat$def) > 0) {
     thetahatstar_def <- .MCApply(
