@@ -31,7 +31,7 @@
 `#> `\
 `#> other attached packages:`\
 `#> [1] Amelia_1.8.3         Rcpp_1.1.2           microbenchmark_1.5.0`\
-`#> [4] lavaan_0.7-3         semmcci_1.1.7       `\
+`#> [4] lavaan_0.7-4         semmcci_1.1.7       `\
 `#> `\
 `#> loaded via a namespace (and not attached):`\
 `#>  [1] tidyr_1.3.2       generics_0.1.4    bmemLavaan_0.7    lattice_0.23-1   `\
@@ -156,7 +156,7 @@
 `#> fastmap           "fastmap"           "1.2.0"     `\
 `#> fda               "fda"               "6.3.0"     `\
 `#> fdrtool           "fdrtool"           "1.2.18"    `\
-`#> fds               "fds"               "2.0"       `\
+`#> fds               "fds"               "2.1"       `\
 `#> filelock          "filelock"          "1.0.3"     `\
 `#> fitVARMxID        "fitVARMxID"        "1.1.0"     `\
 `#> FNN               "FNN"               "1.1.4.1"   `\
@@ -170,13 +170,13 @@
 `#> fst               "fst"               "0.9.8"     `\
 `#> fstcore           "fstcore"           "0.10.0"    `\
 `#> furrr             "furrr"             "0.4.0"     `\
-`#> future            "future"            "1.82.0"    `\
+`#> future            "future"            "1.83.0"    `\
 `#> future.apply      "future.apply"      "1.21.0"    `\
 `#> gargle            "gargle"            "1.7.0"     `\
 `#> GauPro            "GauPro"            "0.2.17"    `\
 `#> generics          "generics"          "0.1.4"     `\
 `#> gert              "gert"              "2.5.0"     `\
-`#> ggplot2           "ggplot2"           "4.0.4"     `\
+`#> ggplot2           "ggplot2"           "4.0.5"     `\
 `#> ggrepel           "ggrepel"           "0.9.8"     `\
 `#> gh                "gh"                "1.6.1"     `\
 `#> gifski            "gifski"            "1.32.0-2"  `\
@@ -200,7 +200,7 @@
 `#> hdrcde            "hdrcde"            "3.5.0"     `\
 `#> here              "here"              "1.0.2"     `\
 `#> highr             "highr"             "0.12"      `\
-`#> Hmisc             "Hmisc"             "5.3-1"     `\
+`#> Hmisc             "Hmisc"             "5.3-2"     `\
 `#> hms               "hms"               "1.1.4"     `\
 `#> htmlTable         "htmlTable"         "2.5.0"     `\
 `#> htmltools         "htmltools"         "0.5.9"     `\
@@ -231,7 +231,7 @@
 `#> later             "later"             "1.4.8"     `\
 `#> latex2exp         "latex2exp"         "0.9.8"     `\
 `#> lava              "lava"              "1.11"      `\
-`#> lavaan            "lavaan"            "0.7-3"     `\
+`#> lavaan            "lavaan"            "0.7-4"     `\
 `#> lazyeval          "lazyeval"          "0.2.3"     `\
 `#> lbfgs             "lbfgs"             "1.2.1.2"   `\
 `#> lifecycle         "lifecycle"         "1.0.5"     `\
@@ -252,7 +252,7 @@
 `#> matrixStats       "matrixStats"       "1.5.0"     `\
 `#> mclust            "mclust"            "6.1.4"     `\
 `#> memoise           "memoise"           "2.0.1"     `\
-`#> metaDyn           "metaDyn"           "1.0.4.9002"`\
+`#> metaDyn           "metaDyn"           "1.0.6"     `\
 `#> metaSEM           "metaSEM"           "2.0"       `\
 `#> mice              "mice"              "3.20.0"    `\
 `#> microbenchmark    "microbenchmark"    "1.5.0"     `\
@@ -272,8 +272,8 @@
 `#> nloptr            "nloptr"            "2.2.1"     `\
 `#> numDeriv          "numDeriv"          "2016.8-1.1"`\
 `#> nycflights13      "nycflights13"      "1.0.2"     `\
-`#> OpenMx            "OpenMx"            "2.23.1"    `\
-`#> openssl           "openssl"           "2.6.0"     `\
+`#> OpenMx            "OpenMx"            "2.23.3"    `\
+`#> openssl           "openssl"           "3.0.0"     `\
 `#> otel              "otel"              "0.3.0"     `\
 `#> pak               "pak"               "0.11.2"    `\
 `#> pander            "pander"            "0.6.6"     `\
@@ -328,7 +328,7 @@
 `#> RColorBrewer      "RColorBrewer"      "1.1-3"     `\
 `#> Rcpp              "Rcpp"              "1.1.2"     `\
 `#> RcppArmadillo     "RcppArmadillo"     "15.8.0-1"  `\
-`#> RcppEigen         "RcppEigen"         "0.3.4.0.2" `\
+`#> RcppEigen         "RcppEigen"         "0.5.0.1-1" `\
 `#> RcppParallel      "RcppParallel"      "6.2.1"     `\
 `#> RcppTOML          "RcppTOML"          "0.2.3"     `\
 `#> Rdpack            "Rdpack"            "2.6.6"     `\
@@ -345,7 +345,7 @@
 `#> reshape2          "reshape2"          "1.4.5"     `\
 `#> reticulate        "reticulate"        "1.47.0"    `\
 `#> rex               "rex"               "1.2.2"     `\
-`#> rhdf5             "rhdf5"             "2.58.0"    `\
+`#> rhdf5             "rhdf5"             "2.58.1"    `\
 `#> rhdf5filters      "rhdf5filters"      "1.26.0"    `\
 `#> Rhdf5lib          "Rhdf5lib"          "2.2.0"     `\
 `#> rhub              "rhub"              "2.0.1"     `\
@@ -355,7 +355,7 @@
 `#> rmarkdown         "rmarkdown"         "2.32"      `\
 `#> roxygen2          "roxygen2"          "8.1.2.9000"`\
 `#> rpf               "rpf"               "1.0.15"    `\
-`#> RPostgres         "RPostgres"         "1.4.10"    `\
+`#> RPostgres         "RPostgres"         "1.5.0"     `\
 `#> rProject          "rProject"          "0.0.95"    `\
 `#> rprojroot         "rprojroot"         "2.1.1"     `\
 `#> rsample           "rsample"           "1.3.2"     `\
@@ -365,7 +365,7 @@
 `#> rstudioapi        "rstudioapi"        "0.19.0"    `\
 `#> rversions         "rversions"         "3.0.0"     `\
 `#> rvest             "rvest"             "1.0.5"     `\
-`#> S7                "S7"                "1.0.0"     `\
+`#> S7                "S7"                "1.0.1"     `\
 `#> sandwich          "sandwich"          "3.1-3"     `\
 `#> sass              "sass"              "0.5.0"     `\
 `#> scales            "scales"            "1.4.0"     `\
@@ -482,7 +482,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      51%
+    #> CPU(s) scaling MHz:                      46%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.76
@@ -517,6 +517,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       4.4Gi        29Gi        19Mi        10Gi        40Gi
-    #> Swap:           22Gi       2.8Mi        22Gi
-    #> Total:          66Gi       4.4Gi        52Gi
+    #> Mem:            44Gi       2.5Gi        39Gi        13Mi       2.6Gi        41Gi
+    #> Swap:           22Gi          0B        22Gi
+    #> Total:          66Gi       2.5Gi        62Gi
