@@ -193,16 +193,16 @@ Nonparametric bootstrap confidence intervals can be generated in
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_01``, unit ``=`` ``"ms"``)`\
 `#>   expr        min         lq       mean     median         uq        max neval`\
-`#> 1   MC   149.9555   158.2881   166.4461   164.8664   173.1343   190.5631    10`\
-`#> 2   NB 16008.8070 16960.7375 17342.4351 17537.2919 17747.2517 17971.8765    10`
+`#> 1   MC   141.8239   181.3191   197.8488   205.6418   221.3367   234.5206    10`\
+`#> 2   NB 15683.2478 17187.8632 19120.9942 19269.8922 21268.6031 22420.8283    10`
 
 ### Summary of Benchmark Results Relative to the Faster Method
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_01``, unit ``=`` ``"relative"``)`\
-`#>   expr     min      lq     mean   median       uq      max neval`\
-`#> 1   MC   1.000   1.000   1.0000   1.0000   1.0000  1.00000    10`\
-`#> 2   NB 106.757 107.151 104.1925 106.3728 102.5057 94.30932    10`
+`#>   expr      min       lq     mean   median       uq      max neval`\
+`#> 1   MC   1.0000  1.00000  1.00000  1.00000  1.00000  1.00000    10`\
+`#> 2   NB 110.5826 94.79346 96.64449 93.70611 96.09162 95.60283    10`
 
 ## Plot
 
@@ -242,17 +242,17 @@ Nonparametric bootstrap confidence intervals can be generated in
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_02``, unit ``=`` ``"ms"``)`\
-`#>   expr      min         lq       mean     median         uq        max neval`\
-`#> 1   MC   107.31   123.5242   148.5646   126.9887   133.6391   333.5551    10`\
-`#> 2   NB 16300.89 17024.7028 21092.1270 17582.6221 23785.9185 31640.1189    10`
+`#>   expr        min         lq       mean     median         uq        max neval`\
+`#> 1   MC   101.5318   104.5973   110.7876   111.0153   119.3948   119.5571    10`\
+`#> 2   NB 15226.9749 15313.8113 15569.9517 15603.3416 15710.9996 16218.6816    10`
 
 ### Summary of Benchmark Results Relative to the Faster Method
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_02``, unit ``=`` ``"relative"``)`\
 `#>   expr      min       lq     mean   median       uq      max neval`\
-`#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000  1.00000    10`\
-`#> 2   NB 151.9047 137.8248 141.9728 138.4582 177.9862 94.85724    10`
+`#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000    10`\
+`#> 2   NB 149.9724 146.4074 140.5388 140.5513 131.5886 135.6563    10`
 
 ## Plot
 
