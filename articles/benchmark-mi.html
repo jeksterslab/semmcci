@@ -287,18 +287,18 @@ Imputation)<a class="anchor" aria-label="anchor" href="#nonparametric-bootstrap-
 </h3>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_01</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr        min        lq       mean     median         uq        max neval</span></span>
-<span><span class="co">#&gt; 1   MC   140.8987   146.764   152.0223   151.9907   157.1416   161.2039    10</span></span>
-<span><span class="co">#&gt; 2   NB 14871.0596 15071.197 15188.4672 15201.2322 15253.6921 15436.0786    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr        min         lq       mean     median         uq        max neval</span></span>
+<span><span class="co">#&gt; 1   MC   144.5957   152.0194   156.4769   156.3214   162.1764   165.9219    10</span></span>
+<span><span class="co">#&gt; 2   NB 15415.7319 15560.8970 15648.3412 15637.1388 15696.1379 15962.1420    10</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="summary-of-benchmark-results-relative-to-the-faster-method">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method"></a>
 </h3>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_01</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min     lq     mean   median       uq      max neval</span></span>
-<span><span class="co">#&gt; 1   MC   1.0000   1.00  1.00000   1.0000  1.00000  1.00000    10</span></span>
-<span><span class="co">#&gt; 2   NB 105.5444 102.69 99.90948 100.0142 97.06972 95.75499    10</span></span></code></pre></div>
+<span><span class="co">#&gt;   expr      min       lq     mean  median       uq      max neval</span></span>
+<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.0000   1.000  1.00000  1.00000    10</span></span>
+<span><span class="co">#&gt; 2   NB 106.6127 102.3613 100.0042 100.032 96.78433 96.20272    10</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">
@@ -306,63 +306,9 @@ Imputation)<a class="anchor" aria-label="anchor" href="#nonparametric-bootstrap-
 </h2>
 <p><img src="fig-vignettes-benchmark-unnamed-chunk-17-1.png" alt="" width="3300"></p>
 </div>
-<div class="section level2">
-<h2 id="benchmark---monte-carlo-method-with-precalculated-estimates-and-multiple-imputation">Benchmark - Monte Carlo Method with Precalculated Estimates and
-Multiple Imputation<a class="anchor" aria-label="anchor" href="#benchmark---monte-carlo-method-with-precalculated-estimates-and-multiple-imputation"></a>
-</h2>
-<div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="va">fit</span> <span class="op">&lt;-</span> <span class="fu">lavaan</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lavaan/man/sem.html" class="external-link">sem</a></span><span class="op">(</span></span>
-<span>  data <span class="op">=</span> <span class="va">df</span>,</span>
-<span>  model <span class="op">=</span> <span class="va">model</span></span>
-<span><span class="op">)</span></span>
-<span><span class="va">mi</span> <span class="op">&lt;-</span> <span class="fu">Amelia</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/Amelia/man/amelia.html" class="external-link">amelia</a></span><span class="op">(</span></span>
-<span>  x <span class="op">=</span> <span class="va">df</span>,</span>
-<span>  m <span class="op">=</span> <span class="va">m</span>,</span>
-<span>  p2s <span class="op">=</span> <span class="fl">0</span></span>
-<span><span class="op">)</span></span>
-<span><span class="va">benchmark_mi_02</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/microbenchmark/man/microbenchmark.html" class="external-link">microbenchmark</a></span><span class="op">(</span></span>
-<span>  MC <span class="op">=</span> <span class="fu"><a href="../reference/MCMI.html">MCMI</a></span><span class="op">(</span></span>
-<span>    lav <span class="op">=</span> <span class="va">fit</span>,</span>
-<span>    R <span class="op">=</span> <span class="va">R</span>,</span>
-<span>    decomposition <span class="op">=</span> <span class="st">"chol"</span>,</span>
-<span>    pd <span class="op">=</span> <span class="cn">FALSE</span>,</span>
-<span>    mi <span class="op">=</span> <span class="va">mi</span></span>
-<span>  <span class="op">)</span>,</span>
-<span>  NB <span class="op">=</span> <span class="fu">bmemLavaan</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/bmemLavaan/man/bmem.html" class="external-link">bmem</a></span><span class="op">(</span></span>
-<span>    data <span class="op">=</span> <span class="va">df</span>,</span>
-<span>    model <span class="op">=</span> <span class="va">model</span>,</span>
-<span>    method <span class="op">=</span> <span class="st">"mi"</span>,</span>
-<span>    boot <span class="op">=</span> <span class="va">B</span>,</span>
-<span>    m <span class="op">=</span> <span class="va">m</span></span>
-<span>  <span class="op">)</span>,</span>
-<span>  times <span class="op">=</span> <span class="fl">10</span></span>
-<span><span class="op">)</span></span></code></pre></div>
-<div class="section level3">
-<h3 id="summary-of-benchmark-results-1">Summary of Benchmark Results<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-1"></a>
-</h3>
-<div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_02</span>, unit <span class="op">=</span> <span class="st">"ms"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr        min         lq       mean     median         uq        max neval</span></span>
-<span><span class="co">#&gt; 1   MC   101.4621   105.1708   109.4942   108.9663   114.9289   116.6881    10</span></span>
-<span><span class="co">#&gt; 2   NB 14877.2690 14991.5419 15160.8018 15167.6619 15358.0065 15394.6579    10</span></span></code></pre></div>
-</div>
-<div class="section level3">
-<h3 id="summary-of-benchmark-results-relative-to-the-faster-method-1">Summary of Benchmark Results Relative to the Faster Method<a class="anchor" aria-label="anchor" href="#summary-of-benchmark-results-relative-to-the-faster-method-1"></a>
-</h3>
-<div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">benchmark_mi_02</span>, unit <span class="op">=</span> <span class="st">"relative"</span><span class="op">)</span></span>
-<span><span class="co">#&gt;   expr      min       lq     mean   median       uq    max neval</span></span>
-<span><span class="co">#&gt; 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.00    10</span></span>
-<span><span class="co">#&gt; 2   NB 146.6288 142.5447 138.4621 139.1959 133.6305 131.93    10</span></span></code></pre></div>
-</div>
-</div>
-<div class="section level2">
-<h2 id="plot-1">Plot<a class="anchor" aria-label="anchor" href="#plot-1"></a>
-</h2>
-<p><img src="fig-vignettes-benchmark-unnamed-chunk-22-1.png" alt="" width="3300"></p>
-</div>
 <div class="section level2 unnumbered">
-<h2 class="unnumbered" id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
+<h2 class="unnumbered" id="benchmark---monte-carlo-method-with-precalculated-estimates-and-multiple-imputation">Benchmark - Monte Carlo Method with Precalculated
+Estimates and Multiple Imputation<a class="anchor" aria-label="anchor" href="#benchmark---monte-carlo-method-with-precalculated-estimates-and-multiple-imputation"></a>
 </h2>
 <div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0" line-spacing="2">
 <div id="ref-Pesigan-Cheung-2024" class="csl-entry">

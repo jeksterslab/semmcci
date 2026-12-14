@@ -54,7 +54,7 @@
   <main id="main" class="col-md-9"><div class="section level1">
 <div class="page-header"><h1 id="semmcci">semmcci<a class="anchor" aria-label="anchor" href="#semmcci"></a>
 </h1></div>
-<p>Ivan Jacob Agaloos Pesigan 2026-12-14 02:28:38</p>
+<p>Ivan Jacob Agaloos Pesigan 2026-12-14 04:01:02</p>
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 <!-- badges: start -->
 
@@ -89,14 +89,14 @@
 </h3>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">df</span><span class="op">)</span></span>
-<span><span class="co">#&gt;        X                  M                  Y           </span></span>
-<span><span class="co">#&gt;  Min.   :-2.83715   Min.   :-3.68876   Min.   :-2.87043  </span></span>
-<span><span class="co">#&gt;  1st Qu.:-0.71121   1st Qu.:-0.70566   1st Qu.:-0.66718  </span></span>
-<span><span class="co">#&gt;  Median :-0.01171   Median : 0.03525   Median :-0.04013  </span></span>
-<span><span class="co">#&gt;  Mean   :-0.02419   Mean   :-0.01054   Mean   :-0.01456  </span></span>
-<span><span class="co">#&gt;  3rd Qu.: 0.61829   3rd Qu.: 0.67891   3rd Qu.: 0.61342  </span></span>
-<span><span class="co">#&gt;  Max.   : 3.41205   Max.   : 2.77936   Max.   : 3.14982  </span></span>
-<span><span class="co">#&gt;  NAs    :100        NAs    :100        NAs    :100</span></span></code></pre></div>
+<span><span class="co">#&gt;        X                   M                  Y            </span></span>
+<span><span class="co">#&gt;  Min.   :-2.854824   Min.   :-3.17243   Min.   :-3.302662  </span></span>
+<span><span class="co">#&gt;  1st Qu.:-0.716982   1st Qu.:-0.69454   1st Qu.:-0.706021  </span></span>
+<span><span class="co">#&gt;  Median : 0.058627   Median :-0.06267   Median : 0.017117  </span></span>
+<span><span class="co">#&gt;  Mean   : 0.009944   Mean   :-0.03940   Mean   : 0.006723  </span></span>
+<span><span class="co">#&gt;  3rd Qu.: 0.734185   3rd Qu.: 0.59011   3rd Qu.: 0.709890  </span></span>
+<span><span class="co">#&gt;  Max.   : 3.122662   Max.   : 3.30916   Max.   : 2.784636  </span></span>
+<span><span class="co">#&gt;  NAs    :100         NAs    :100        NAs    :100</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="model-specification">Model Specification<a class="anchor" aria-label="anchor" href="#model-specification"></a>
@@ -124,18 +124,18 @@
 <span><span class="va">mc</span></span>
 <span><span class="co">#&gt; Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;              est     se     R    2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp        0.2643 0.0312 20000  0.2036 0.3251</span></span>
-<span><span class="co">#&gt; b         0.5183 0.0289 20000  0.4617 0.5748</span></span>
-<span><span class="co">#&gt; a         0.5086 0.0314 20000  0.4471 0.5704</span></span>
-<span><span class="co">#&gt; X~~X      0.9578 0.0452 20000  0.8688 1.0457</span></span>
-<span><span class="co">#&gt; Y~~Y      0.5636 0.0277 20000  0.5084 0.6175</span></span>
-<span><span class="co">#&gt; M~~M      0.8183 0.0396 20000  0.7411 0.8955</span></span>
-<span><span class="co">#&gt; Y~1       0.0097 0.0255 20000 -0.0400 0.0599</span></span>
-<span><span class="co">#&gt; M~1       0.0008 0.0297 20000 -0.0571 0.0590</span></span>
-<span><span class="co">#&gt; X~1      -0.0263 0.0323 20000 -0.0896 0.0368</span></span>
-<span><span class="co">#&gt; indirect  0.2636 0.0218 20000  0.2223 0.3073</span></span>
-<span><span class="co">#&gt; direct    0.2643 0.0312 20000  0.2036 0.3251</span></span>
-<span><span class="co">#&gt; total     0.5279 0.0308 20000  0.4676 0.5881</span></span></code></pre></div>
+<span><span class="co">#&gt; cp        0.3162 0.0303 20000  0.2564 0.3755</span></span>
+<span><span class="co">#&gt; b         0.4226 0.0318 20000  0.3606 0.4857</span></span>
+<span><span class="co">#&gt; a         0.4806 0.0283 20000  0.4253 0.5367</span></span>
+<span><span class="co">#&gt; X~~X      1.0345 0.0487 20000  0.9388 1.1289</span></span>
+<span><span class="co">#&gt; Y~~Y      0.5796 0.0282 20000  0.5240 0.6346</span></span>
+<span><span class="co">#&gt; M~~M      0.7243 0.0350 20000  0.6554 0.7925</span></span>
+<span><span class="co">#&gt; Y~1       0.0220 0.0258 20000 -0.0276 0.0732</span></span>
+<span><span class="co">#&gt; M~1      -0.0319 0.0284 20000 -0.0877 0.0236</span></span>
+<span><span class="co">#&gt; X~1       0.0001 0.0332 20000 -0.0643 0.0653</span></span>
+<span><span class="co">#&gt; indirect  0.2031 0.0193 20000  0.1664 0.2428</span></span>
+<span><span class="co">#&gt; direct    0.3162 0.0303 20000  0.2564 0.3755</span></span>
+<span><span class="co">#&gt; total     0.5193 0.0280 20000  0.4646 0.5741</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="monte-carlo-confidence-intervals---multiple-imputation">Monte Carlo Confidence Intervals - Multiple Imputation<a class="anchor" aria-label="anchor" href="#monte-carlo-confidence-intervals---multiple-imputation"></a>
@@ -158,15 +158,15 @@
 <span><span class="va">mcmi</span></span>
 <span><span class="co">#&gt; Monte Carlo Confidence Intervals (Multiple Imputation Estimates)</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2635 0.0317 20000 0.2012 0.3258</span></span>
-<span><span class="co">#&gt; b        0.5182 0.0296 20000 0.4612 0.5758</span></span>
-<span><span class="co">#&gt; a        0.5072 0.0312 20000 0.4458 0.5681</span></span>
-<span><span class="co">#&gt; X~~X     0.9601 0.0450 20000 0.8714 1.0489</span></span>
-<span><span class="co">#&gt; Y~~Y     0.5629 0.0275 20000 0.5089 0.6166</span></span>
-<span><span class="co">#&gt; M~~M     0.8182 0.0394 20000 0.7420 0.8950</span></span>
-<span><span class="co">#&gt; indirect 0.2629 0.0220 20000 0.2210 0.3075</span></span>
-<span><span class="co">#&gt; direct   0.2635 0.0317 20000 0.2012 0.3258</span></span>
-<span><span class="co">#&gt; total    0.5264 0.0309 20000 0.4657 0.5873</span></span></code></pre></div>
+<span><span class="co">#&gt; cp       0.3163 0.0311 20000 0.2552 0.3773</span></span>
+<span><span class="co">#&gt; b        0.4201 0.0325 20000 0.3573 0.4835</span></span>
+<span><span class="co">#&gt; a        0.4799 0.0282 20000 0.4243 0.5348</span></span>
+<span><span class="co">#&gt; X~~X     1.0357 0.0485 20000 0.9402 1.1314</span></span>
+<span><span class="co">#&gt; Y~~Y     0.5807 0.0288 20000 0.5242 0.6369</span></span>
+<span><span class="co">#&gt; M~~M     0.7230 0.0347 20000 0.6557 0.7906</span></span>
+<span><span class="co">#&gt; indirect 0.2016 0.0195 20000 0.1645 0.2412</span></span>
+<span><span class="co">#&gt; direct   0.3163 0.0311 20000 0.2552 0.3773</span></span>
+<span><span class="co">#&gt; total    0.5179 0.0283 20000 0.4623 0.5733</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="standardized-monte-carlo-confidence-intervals">Standardized Monte Carlo Confidence Intervals<a class="anchor" aria-label="anchor" href="#standardized-monte-carlo-confidence-intervals"></a>
@@ -176,28 +176,28 @@
 <code class="sourceCode R"><span><span class="fu"><a href="reference/MCStd.html">MCStd</a></span><span class="op">(</span>mc <span class="op">=</span> <span class="va">mc</span>, alpha <span class="op">=</span> <span class="fl">0.05</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Standardized Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;              est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp        0.2524 0.0293 20000 0.1959 0.3096</span></span>
-<span><span class="co">#&gt; b         0.5222 0.0266 20000 0.4695 0.5732</span></span>
-<span><span class="co">#&gt; a         0.4821 0.0263 20000 0.4298 0.5321</span></span>
+<span><span class="co">#&gt; cp        0.3236 0.0302 20000 0.2633 0.3826</span></span>
+<span><span class="co">#&gt; b         0.4173 0.0297 20000 0.3583 0.4750</span></span>
+<span><span class="co">#&gt; a         0.4981 0.0257 20000 0.4469 0.5480</span></span>
 <span><span class="co">#&gt; X~~X      1.0000 0.0000 20000 1.0000 1.0000</span></span>
-<span><span class="co">#&gt; Y~~Y      0.5365 0.0253 20000 0.4867 0.5862</span></span>
-<span><span class="co">#&gt; M~~M      0.7676 0.0253 20000 0.7168 0.8153</span></span>
-<span><span class="co">#&gt; indirect  0.0094 0.0188 20000 0.2154 0.2885</span></span>
-<span><span class="co">#&gt; direct    0.0007 0.0293 20000 0.1959 0.3096</span></span>
-<span><span class="co">#&gt; total    -0.0269 0.0255 20000 0.4524 0.5527</span></span></code></pre></div>
+<span><span class="co">#&gt; Y~~Y      0.5867 0.0257 20000 0.5362 0.6363</span></span>
+<span><span class="co">#&gt; M~~M      0.7519 0.0256 20000 0.6997 0.8003</span></span>
+<span><span class="co">#&gt; indirect  0.0222 0.0183 20000 0.1724 0.2445</span></span>
+<span><span class="co">#&gt; direct   -0.0325 0.0302 20000 0.2633 0.3826</span></span>
+<span><span class="co">#&gt; total     0.0001 0.0244 20000 0.4822 0.5774</span></span></code></pre></div>
 <div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/MCStd.html">MCStd</a></span><span class="op">(</span>mc <span class="op">=</span> <span class="va">mcmi</span>, alpha <span class="op">=</span> <span class="fl">0.05</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Standardized Monte Carlo Confidence Intervals</span></span>
 <span><span class="co">#&gt;             est     se     R   2.5%  97.5%</span></span>
-<span><span class="co">#&gt; cp       0.2575 0.0300 20000 0.1926 0.3102</span></span>
-<span><span class="co">#&gt; b        0.5259 0.0271 20000 0.4688 0.5748</span></span>
-<span><span class="co">#&gt; a        0.4895 0.0261 20000 0.4287 0.5310</span></span>
+<span><span class="co">#&gt; cp       0.3199 0.0311 20000 0.2624 0.3840</span></span>
+<span><span class="co">#&gt; b        0.4053 0.0306 20000 0.3549 0.4742</span></span>
+<span><span class="co">#&gt; a        0.4958 0.0254 20000 0.4465 0.5462</span></span>
 <span><span class="co">#&gt; X~~X     1.0000 0.0000 20000 1.0000 1.0000</span></span>
-<span><span class="co">#&gt; Y~~Y     0.5245 0.0252 20000 0.4873 0.5864</span></span>
-<span><span class="co">#&gt; M~~M     0.7604 0.0250 20000 0.7181 0.8162</span></span>
-<span><span class="co">#&gt; indirect 0.2574 0.0189 20000 0.2147 0.2889</span></span>
-<span><span class="co">#&gt; direct   0.2575 0.0300 20000 0.1926 0.3102</span></span>
-<span><span class="co">#&gt; total    0.5149 0.0257 20000 0.4513 0.5522</span></span></code></pre></div>
+<span><span class="co">#&gt; Y~~Y     0.6048 0.0263 20000 0.5367 0.6405</span></span>
+<span><span class="co">#&gt; M~~M     0.7542 0.0253 20000 0.7017 0.8007</span></span>
+<span><span class="co">#&gt; indirect 0.2010 0.0186 20000 0.1709 0.2436</span></span>
+<span><span class="co">#&gt; direct   0.3199 0.0311 20000 0.2624 0.3840</span></span>
+<span><span class="co">#&gt; total    0.5209 0.0250 20000 0.4802 0.5777</span></span></code></pre></div>
 </div>
 </div>
 <div class="section level2">

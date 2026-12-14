@@ -30,25 +30,19 @@
 `#> [1] stats     graphics  grDevices utils     datasets  methods   base     `\
 `#> `\
 `#> other attached packages:`\
-`#> [1] Amelia_1.8.3         Rcpp_1.1.2           microbenchmark_1.5.0`\
-`#> [4] lavaan_0.7-4         semmcci_1.1.7       `\
+`#> [1] microbenchmark_1.5.0 lavaan_0.7-4         semmcci_1.1.7       `\
 `#> `\
 `#> loaded via a namespace (and not attached):`\
-`#>  [1] tidyr_1.3.2       generics_0.1.4    bmemLavaan_0.7    lattice_0.23-1   `\
-`#>  [5] magrittr_2.0.5    lme4_2.1-0        evaluate_1.0.5    grid_4.6.2       `\
-`#>  [9] mice_3.20.0       rprojroot_2.1.1   Matrix_1.7-6      nnet_7.3-21      `\
-`#> [13] backports_1.5.1   snowfall_1.84-6.3 purrr_1.2.2       rProject_0.0.108 `\
-`#> [17] mi_1.3.3          pbivnorm_0.6.0    abind_1.4-8       mnormt_2.1.2     `\
-`#> [21] reformulas_0.4.4  Rdpack_2.6.6      cli_3.6.6.9000    rlang_1.3.0      `\
-`#> [25] rbibutils_2.4.1   splines_4.6.2     otel_0.3.0        rsem_0.5.1       `\
-`#> [29] tools_4.6.2       parallel_4.6.2    nloptr_2.2.1      coda_0.19-4.1    `\
-`#> [33] minqa_1.2.8       dplyr_1.2.1       boot_1.3-32       broom_1.0.13     `\
-`#> [37] rpart_4.1.27      vctrs_0.7.3       sem_3.1-16        R6_2.6.1         `\
-`#> [41] stats4_4.6.2      lifecycle_1.0.5   MASS_7.3-66       foreign_0.8-92   `\
-`#> [45] pkgconfig_2.0.3   progressr_1.1.0   pillar_1.11.1     glue_1.8.1       `\
-`#> [49] tidyselect_1.2.1  tibble_3.3.1      arm_1.15-4        xfun_0.63        `\
-`#> [53] knitr_1.52        nlme_3.1-171      snow_0.4-4        compiler_4.6.2   `\
-`#> [57] quadprog_1.5-8`
+`#>  [1] vctrs_0.7.3      progressr_1.1.0  rProject_0.0.108 cli_3.6.6.9000  `\
+`#>  [5] knitr_1.52       rlang_1.3.0      xfun_0.63        otel_0.3.0      `\
+`#>  [9] purrr_1.2.2      generics_0.1.4   mice_3.20.0      glue_1.8.1      `\
+`#> [13] backports_1.5.1  pbivnorm_0.6.0   nnet_7.3-21      rprojroot_2.1.1 `\
+`#> [17] stats4_4.6.2     grid_4.6.2       quadprog_1.5-8   evaluate_1.0.5  `\
+`#> [21] tibble_3.3.1     MASS_7.3-66      lifecycle_1.0.5  compiler_4.6.2  `\
+`#> [25] dplyr_1.2.1      pkgconfig_2.0.3  Rcpp_1.1.2       tidyr_1.3.2     `\
+`#> [29] lattice_0.23-1   R6_2.6.1         tidyselect_1.2.1 pillar_1.11.1   `\
+`#> [33] mnormt_2.1.2     parallel_4.6.2   magrittr_2.0.5   rpart_4.1.27    `\
+`#> [37] tools_4.6.2      broom_1.0.13`
 
 ## Packages
 
@@ -517,6 +511,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       3.7Gi        31Gi        20Mi       9.7Gi        40Gi
+    #> Mem:            44Gi       5.0Gi        28Gi        14Mi        11Gi        39Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       3.7Gi        54Gi
+    #> Total:          66Gi       5.0Gi        51Gi

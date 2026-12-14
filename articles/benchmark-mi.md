@@ -192,73 +192,23 @@ Nonparametric bootstrap confidence intervals can be generated in
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_01``, unit ``=`` ``"ms"``)`\
-`#>   expr        min        lq       mean     median         uq        max neval`\
-`#> 1   MC   140.8987   146.764   152.0223   151.9907   157.1416   161.2039    10`\
-`#> 2   NB 14871.0596 15071.197 15188.4672 15201.2322 15253.6921 15436.0786    10`
+`#>   expr        min         lq       mean     median         uq        max neval`\
+`#> 1   MC   144.5957   152.0194   156.4769   156.3214   162.1764   165.9219    10`\
+`#> 2   NB 15415.7319 15560.8970 15648.3412 15637.1388 15696.1379 15962.1420    10`
 
 ### Summary of Benchmark Results Relative to the Faster Method
 
 \
 [`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_01``, unit ``=`` ``"relative"``)`\
-`#>   expr      min     lq     mean   median       uq      max neval`\
-`#> 1   MC   1.0000   1.00  1.00000   1.0000  1.00000  1.00000    10`\
-`#> 2   NB 105.5444 102.69 99.90948 100.0142 97.06972 95.75499    10`
+`#>   expr      min       lq     mean  median       uq      max neval`\
+`#> 1   MC   1.0000   1.0000   1.0000   1.000  1.00000  1.00000    10`\
+`#> 2   NB 106.6127 102.3613 100.0042 100.032 96.78433 96.20272    10`
 
 ## Plot
 
 ![](fig-vignettes-benchmark-unnamed-chunk-17-1.png)
 
 ## Benchmark - Monte Carlo Method with Precalculated Estimates and Multiple Imputation
-
-\
-`fit`` ``<-`` ``lavaan``::`[`sem`](https://rdrr.io/pkg/lavaan/man/sem.html)`(`\
-`  data ``=`` ``df``,`\
-`  model ``=`` ``model`\
-`)`\
-`mi`` ``<-`` ``Amelia``::`[`amelia`](https://rdrr.io/pkg/Amelia/man/amelia.html)`(`\
-`  x ``=`` ``df``,`\
-`  m ``=`` ``m``,`\
-`  p2s ``=`` ``0`\
-`)`\
-`benchmark_mi_02`` ``<-`` `[`microbenchmark`](https://rdrr.io/pkg/microbenchmark/man/microbenchmark.html)`(`\
-`  MC ``=`` `[`MCMI`](https://jeksterslab.github.io/semmcci/reference/MCMI.md)`(`\
-`    lav ``=`` ``fit``,`\
-`    R ``=`` ``R``,`\
-`    decomposition ``=`` ``"chol"``,`\
-`    pd ``=`` ``FALSE``,`\
-`    mi ``=`` ``mi`\
-`  ``)``,`\
-`  NB ``=`` ``bmemLavaan``::`[`bmem`](https://rdrr.io/pkg/bmemLavaan/man/bmem.html)`(`\
-`    data ``=`` ``df``,`\
-`    model ``=`` ``model``,`\
-`    method ``=`` ``"mi"``,`\
-`    boot ``=`` ``B``,`\
-`    m ``=`` ``m`\
-`  ``)``,`\
-`  times ``=`` ``10`\
-`)`
-
-### Summary of Benchmark Results
-
-\
-[`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_02``, unit ``=`` ``"ms"``)`\
-`#>   expr        min         lq       mean     median         uq        max neval`\
-`#> 1   MC   101.4621   105.1708   109.4942   108.9663   114.9289   116.6881    10`\
-`#> 2   NB 14877.2690 14991.5419 15160.8018 15167.6619 15358.0065 15394.6579    10`
-
-### Summary of Benchmark Results Relative to the Faster Method
-
-\
-[`summary`](https://rdrr.io/r/base/summary.html)`(``object ``=`` ``benchmark_mi_02``, unit ``=`` ``"relative"``)`\
-`#>   expr      min       lq     mean   median       uq    max neval`\
-`#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.00    10`\
-`#> 2   NB 146.6288 142.5447 138.4621 139.1959 133.6305 131.93    10`
-
-## Plot
-
-![](fig-vignettes-benchmark-unnamed-chunk-22-1.png)
-
-## References
 
 Pesigan, I. J. A., & Cheung, S. F. (2024). Monte Carlo confidence
 intervals for the indirect effect with missing data. *Behavior Research
