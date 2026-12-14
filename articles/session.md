@@ -37,7 +37,7 @@
 `#>  [1] tidyr_1.3.2       generics_0.1.4    bmemLavaan_0.7    lattice_0.23-1   `\
 `#>  [5] magrittr_2.0.5    lme4_2.1-0        evaluate_1.0.5    grid_4.6.2       `\
 `#>  [9] mice_3.20.0       rprojroot_2.1.1   Matrix_1.7-6      nnet_7.3-21      `\
-`#> [13] backports_1.5.1   snowfall_1.84-6.3 purrr_1.2.2       rProject_0.0.107 `\
+`#> [13] backports_1.5.1   snowfall_1.84-6.3 purrr_1.2.2       rProject_0.0.108 `\
 `#> [17] mi_1.3.3          pbivnorm_0.6.0    abind_1.4-8       mnormt_2.1.2     `\
 `#> [21] reformulas_0.4.4  Rdpack_2.6.6      cli_3.6.6.9000    rlang_1.3.0      `\
 `#> [25] rbibutils_2.4.1   splines_4.6.2     otel_0.3.0        rsem_0.5.1       `\
@@ -57,7 +57,7 @@
 `#>                   Package             Version     `\
 `#> bmemLavaan        "bmemLavaan"        "0.7"       `\
 `#> mi                "mi"                "1.3.3"     `\
-`#> rProject          "rProject"          "0.0.107"   `\
+`#> rProject          "rProject"          "0.0.108"   `\
 `#> rsem              "rsem"              "0.5.1"     `\
 `#> sem               "sem"               "3.1-16"    `\
 `#> semmcci           "semmcci"           "1.1.7"     `\
@@ -482,7 +482,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      53%
+    #> CPU(s) scaling MHz:                      49%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.77
@@ -517,6 +517,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       4.0Gi        32Gi        13Mi       8.9Gi        40Gi
+    #> Mem:            44Gi       3.7Gi        31Gi        20Mi       9.7Gi        40Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       4.0Gi        54Gi
+    #> Total:          66Gi       3.7Gi        54Gi
