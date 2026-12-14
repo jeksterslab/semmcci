@@ -191,9 +191,9 @@ benchmark_fiml_01 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_fiml_01, unit = "ms")
-#>   expr        min          lq        mean      median          uq         max
-#> 1   MC    38.7325    39.40205    40.65987    40.42967    41.53123    43.69356
-#> 2   NB 11899.0636 11940.41655 12003.13996 12015.72467 12042.39146 12113.69136
+#>   expr         min          lq        mean      median          uq       max
+#> 1   MC    40.03179    42.62471    63.59325    46.81596    92.88659   120.565
+#> 2   NB 12617.97956 13355.37117 18725.67789 15144.38590 24228.57634 28142.391
 #>   neval
 #> 1    10
 #> 2    10
@@ -204,9 +204,9 @@ summary(object = benchmark_fiml_01, unit = "ms")
 
 ``` r
 summary(object = benchmark_fiml_01, unit = "relative")
-#>   expr      min       lq     mean   median       uq     max neval
-#> 1   MC   1.0000   1.0000   1.0000   1.0000   1.0000   1.000    10
-#> 2   NB 307.2113 303.0405 295.2085 297.2007 289.9599 277.242    10
+#>   expr     min       lq     mean   median       uq      max neval
+#> 1   MC   1.000   1.0000   1.0000   1.0000   1.0000   1.0000    10
+#> 2   NB 315.199 313.3246 294.4601 323.4877 260.8404 233.4209    10
 ```
 
 ## Plot
@@ -247,12 +247,12 @@ benchmark_fiml_02 <- microbenchmark(
 
 ``` r
 summary(object = benchmark_fiml_02, unit = "ms")
-#>   expr          min           lq         mean       median          uq
-#> 1   MC     3.529613     3.632466     3.807677     3.777825     3.82603
-#> 2   NB 11633.236394 11710.599781 11813.128682 11810.686301 11892.57088
+#>   expr          min           lq         mean       median           uq
+#> 1   MC     3.756961     4.089606     4.256946     4.335669     4.430589
+#> 2   NB 12715.653517 13267.025470 14068.094780 13435.639113 14126.178794
 #>            max neval
-#> 1     4.550053    10
-#> 2 12009.935776    10
+#> 1     4.702981    10
+#> 2 18067.211398    10
 ```
 
 ### Summary of Benchmark Results Relative to the Faster Method
@@ -260,9 +260,9 @@ summary(object = benchmark_fiml_02, unit = "ms")
 
 ``` r
 summary(object = benchmark_fiml_02, unit = "relative")
-#>   expr      min      lq    mean   median       uq      max neval
-#> 1   MC    1.000    1.00    1.00    1.000    1.000    1.000    10
-#> 2   NB 3295.896 3223.87 3102.45 3126.319 3108.332 2639.516    10
+#>   expr      min       lq     mean   median      uq      max neval
+#> 1   MC    1.000    1.000    1.000    1.000    1.00    1.000    10
+#> 2   NB 3384.558 3244.084 3304.739 3098.861 3188.33 3841.651    10
 ```
 
 ## Plot
