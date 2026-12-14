@@ -54,7 +54,15 @@ lapply(
           ),
           expected = expected
         )
-        # more cores than the machine has: capped at the available cores
+        # more cores than the machine has: capped at the available cores;
+        # a two-core machine is mocked, so that the capped value stays
+        # within the limit of R CMD check --as-cran
+        testthat::local_mocked_bindings(
+          detectCores = function(...) {
+            2L
+          },
+          .package = "parallel"
+        )
         testthat::expect_identical(
           object = semmcci:::.MCFuncApply(
             X = x,
